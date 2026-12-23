@@ -1,8 +1,8 @@
-# Japan AISIはどこへ向かうのか
+# 日本のAI安全機関Japan AISIは、どこへ向かうのか
 
 日本にも、AIの安全性を扱う公的機関があります。2024年2月にできた AIセーフティ・インスティテュート（Japan AISI）です。英国の UK AISI と比べながら、今の体制とこれからの方針を紹介します（2026年12月23日時点）。
 
-## 英国とどのくらい違うか
+## Japan AISIと英国のUK AISIは、どのくらい違うか
 
 | | 日本（Japan AISI） | 英国（UK AISI） |
 |---|---|---|
@@ -11,7 +11,7 @@
 | 予算 | 3.8億円（令和6年度補正） | 年6,600万ポンド（約136億円、2026年12月のレート） |
 | 特徴 | 評価のガイドや基準づくりから始まった | 公開前のAIを、自ら試験してきた |
 
-年度や数え方が違うため、単純には比べられませんが、規模の差は大きく、日本政府の資料も、日本の予算と人員は英米より圧倒的に少ないと認めています。米国の研究機関 CSIS は、各国の同種の機関の年間予算が1,000万ドル前後なのに対し、UK AISI は例外的に大きいと分析しています。
+年度や数え方が違うため、単純には比べられませんが、規模の差は大きく、日本政府の資料も、日本の予算と人員は英米より圧倒的に少ないと認めています。米国の研究機関 CSIS は2024年10月の分析で、各国の同種の機関の年間予算が1,000万ドル前後なのに対し、UK AISI は例外的に大きいと述べています。
 
 出典: [内閣府の資料（2026年4月）](https://www8.cao.go.jp/cstp/ai/aisi/3kai/renrakukaigi_manager/shiryo1_1.pdf)、[UK AISI](https://www.aisi.gov.uk/about)、[CSIS](https://www.csis.org/analysis/ai-safety-institute-international-network-next-steps-and-recommendations)
 
@@ -32,7 +32,7 @@
 
 出典: [Japan AISI「2026年度以降の活動の方向性」](https://aisi.go.jp/assets/pdf/0311_08_future_direction.pdf)、[内閣府の資料](https://www8.cao.go.jp/cstp/ai/aisi/3kai/renrakukaigi_manager/shiryo1_1.pdf)、[ニュースイッチ（2026年12月）](https://newswitch.jp/p/51090)
 
-## 国会ではどう議論されたか
+## Japan AISIの強化は、国会でどう議論されたか
 
 2026年には、複数の党の議員が AISI の強化を取り上げています。確認できた主なやり取りを、日付順に並べます。
 
@@ -53,7 +53,7 @@
 
 出典: [予算委員会の会議録](https://kokkai.ndl.go.jp/simple/detail?minId=122105261X00420260303)、[総務委員会の質疑全文（チームみらい）](https://note.com/team_mirai_log/n/n47b3305aed68)、[内閣委員会の記録（そほど）](https://sohodo.jp/sessions/122104889X01320260520)。役職は当時のもの
 
-## 働いてみたい方へ
+## AIの安全性に関わる仕事をしたい方へ
 
 AIの安全性に、仕事として関わる道もあります。募集の内容は変わるので、応募の前に公式ページを確認してください（2026年12月23日確認）。
 

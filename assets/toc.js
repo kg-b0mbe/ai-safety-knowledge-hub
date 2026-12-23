@@ -15,9 +15,8 @@
       sub.appendChild(li);
     }
   });
-  var wide = window.matchMedia('(min-width: 60rem)');
-  function sync() { toc.open = wide.matches; }
-  sync();
-  wide.addEventListener('change', sync);
+  // 題名と導入文のあとに置く
+  var first = document.querySelector('.doc h2');
+  if (first) first.parentNode.insertBefore(toc, first);
   toc.hidden = false;
 })();

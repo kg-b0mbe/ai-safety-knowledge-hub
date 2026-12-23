@@ -7,7 +7,7 @@
 {% seo %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600&display=swap">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
 </head>
@@ -15,21 +15,16 @@
 <a class="skip" href="#main">本文へ移動</a>
 <header class="site-head"><div class="wrap">
   <a class="site-name" href="{{ '/' | relative_url }}">AIセーフティ知識集約</a>
-  <nav aria-label="ページ一覧">
-    <a href="{{ '/learn/' | relative_url }}"{% if page.url contains '/learn/' %} aria-current="page"{% endif %}>はじめに</a>
-    <a href="{{ '/benchmarks/' | relative_url }}"{% if page.url contains '/benchmarks/' or page.url contains '/answercarefully/' %} aria-current="page"{% endif %}>ベンチマーク</a>
-    <a href="{{ '/concepts/' | relative_url }}"{% if page.url contains '/concepts/' %} aria-current="page"{% endif %}>攻撃</a>
-    <a href="{{ '/judging/' | relative_url }}"{% if page.url contains '/judging/' %} aria-current="page"{% endif %}>判定</a>
-    <a href="{{ '/guidelines/' | relative_url }}"{% if page.url contains '/guidelines/' or page.url contains '/uk-aisi/' or page.url contains '/japan-aisi/' or page.url contains '/japan-research/' or page.url contains '/jai-trust/' %} aria-current="page"{% endif %}>制度</a>
-    <a href="{{ '/references/' | relative_url }}"{% if page.url contains '/references/' %} aria-current="page"{% endif %}>文献</a>
-  </nav>
+  {% if page.home %}{% else %}<details class="menu"><summary>章の一覧</summary><nav aria-label="章の一覧">{% include chapters.html %}</nav></details>{% endif %}
 </div></header>
 {% if page.home %}
-<main id="main" class="home">{{ content }}</main>
+<main id="main" class="home wrap">{{ content }}</main>
 {% else %}
-<div class="page">
+<div class="page wrap">
+  <nav class="side" aria-label="章の一覧">{% include chapters.html %}</nav>
+  <main id="main" class="doc">
   <details class="toc" id="toc" hidden><summary>このページの内容</summary><ol></ol></details>
-  <main id="main" class="doc">{{ content }}
+{{ content }}
 {% for c in site.course %}{% assign p = '/' | append: c.path | append: '/' %}{% if page.url contains p %}{% assign n = forloop.index0 | plus: 1 %}{% unless forloop.last %}{% assign next = site.course[n] %}<p class="next">次に読む<a href="{{ next.path | prepend: '/' | append: '/' | relative_url }}">{{ next.title }}</a></p>{% endunless %}{% endif %}{% endfor %}
 </main>
 </div>

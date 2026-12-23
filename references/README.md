@@ -1,8 +1,8 @@
-# 参考文献・参考論文
+# AIの安全性を学ぶための論文と資料
 
-安全性評価や攻撃手法を学ぶうえで参考になる論文と、関係機関の公開資料を整理します。
+AIの安全性の評価や、AIへの攻撃手法を学ぶときに参考になる論文と、公的機関などが公開している資料を紹介します。
 
-## 論文
+## AIの安全性に関する論文
 
 ### A StrongREJECT for Empty Jailbreaks（StrongREJECT）
 
@@ -42,9 +42,21 @@
 
 ### Capability Changes Under Safety-Alignment Removal: A Stage-Resolved Study of LLMs
 
-- **著者・発表先**: 綿岡晃輝 ほか。ICLR 2027 採択（OpenReview）
+- **著者・発表先**: Huy H. Nguyen、Yusuke Yamauchi、綿岡晃輝（SB Intuitions）。ICLR 2027 採択
 - **リンク**: <https://openreview.net/forum?id=srB3lzJVqR>
 - **要点**: 安全性アライメントを除去するファインチューニングについて、攻撃成功率だけではモデルの変化を捉えきれないことを示した研究。除去後の攻撃成功率は88〜97%に達する一方、性能の変化はモデルや工程ごとに異なり、防御を施しても元の水準まで戻らない場合や、評価プロトコルの違いで差の見え方が変わる場合があることを報告している。
+
+### Refusal in Language Models Is Mediated by a Single Direction
+
+- **著者・発表先**: Andy Arditi ほか（arXiv:2406.11717）
+- **リンク**: <https://arxiv.org/abs/2406.11717>
+- **要点**: 公開されている13の対話モデルで、断る働きが内部のほぼ一つの方向に集まっていることを示し、今の安全性の学習はもろいと結論づけた。
+
+### Uncensored Open-weight Models: Redistribution as the Persistence Layer
+
+- **著者・発表先**: 10a Labs（Juliette Garcia ほか、arXiv:2609.05241）
+- **リンク**: <https://arxiv.org/abs/2609.05241>
+- **要点**: 無検閲モデル3,471件と、その複製8,164件を特定し、元のモデルを消しても複製が残ることを示した。
 
 ### Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
 
@@ -70,7 +82,7 @@
 - **リンク**: <https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q2-4.pdf>
 - **要点**: 品質、対話、安全性の自動採点をまとめて行える日本語のツール。人の採点と比べ、結果の妥当性も確かめている。
 
-## 機関のレポート・資料
+## 公的機関などが公開している報告書と資料
 
 ### AISI Frontier AI Trends Report (2025)
 
