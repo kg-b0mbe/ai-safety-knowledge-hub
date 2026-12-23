@@ -1,4 +1,22 @@
 title: AIセーフティ知識集約
-description: AIの安全性と出力評価について学ぶための知識集約
-theme: jekyll-theme-cayman
+description: AIの安全性と出力評価を学ぶための、日本語の入口。評価ベンチマーク、攻撃手法と評価の考え方、ガイドライン、参考文献を整理しています。
 lang: ja
+url: https://kg-b0mbe.github.io
+baseurl: /ai-safety-knowledge-hub
+repository: kg-b0mbe/ai-safety-knowledge-hub
+
+# テーマは使わず、_layouts/default.html と assets/style.css で表示しています
+theme: null
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - LICENSE
