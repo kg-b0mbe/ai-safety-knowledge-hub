@@ -68,7 +68,14 @@ h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
 .route p{margin:.25rem 0 0}
 @media (min-width:48rem){.route div{display:grid;grid-template-columns:17rem 1fr;gap:2rem}.route p{margin:0}}
 
+.home h3{font-size:1.1875rem;margin:2.5rem 0 .125rem}
+.home h3 + p{margin:0;color:var(--quiet)}
+
 /* 各ページ */
+.next{margin:4rem 0 0;padding:1.25rem;background:var(--tint)}
+.next a{display:block;font-size:1.1875rem;font-weight:700}
+.doc pre{background:var(--tint);padding:1rem 1.125rem;overflow-x:auto;white-space:pre-wrap;line-height:1.75;font-size:.9375rem;margin:0 0 1rem}
+.doc pre code{font-family:inherit;font-size:1em}
 .page{padding-top:2rem}
 .doc{min-width:0;max-width:46rem}
 .doc h1{font-size:clamp(1.625rem,1.3rem + 1.6vw,2.25rem);margin:0 0 1rem}
