@@ -55,18 +55,11 @@ h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
 .ans{flex-basis:100%;max-width:42rem}
 .ans p{display:none;margin:.5rem 0 0}
 #qa:checked ~ .ans .a1,#qb:checked ~ .ans .a2,#qc:checked ~ .ans .a3{display:block}
-.track{margin:0}
-.track svg{display:block;width:100%;height:auto}
-.track .tall{display:none}
-.track figcaption{font-size:.875rem;line-height:1.75;color:var(--quiet);max-width:44rem;margin-top:.75rem}
-.band{fill:var(--band)} .edge{stroke:var(--main);stroke-width:1.5}
-.tick{stroke:var(--rule);stroke-width:1}
-.t{fill:var(--ink);font-size:17px} .t.q{fill:var(--quiet);font-size:15px} .t.b{font-weight:700}
-.t.h{fill:var(--harm)} .t.r{fill:var(--refuse)} .t.m{fill:var(--main)}
-.ln{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
-.ln.h{stroke:var(--harm)} .ln.m{stroke:var(--main)} .ln.r{stroke:var(--refuse)}
-.dot.h{fill:var(--harm)} .dot.m{fill:var(--main)} .dot.r{fill:var(--refuse)}
-@media (max-width:40rem){.track .wide{display:none}.track .tall{display:block}}
+.topics{margin:1.25rem 0 0;border-top:3px solid var(--red)}
+.topics div{padding:1.125rem 0;border-bottom:1px solid var(--rule)}
+.topics dt{font-weight:700;font-size:1.125rem;line-height:1.5}
+.topics dd{margin:.25rem 0 0}
+@media (min-width:48rem){.topics div{display:grid;grid-template-columns:20rem 1fr;gap:2rem}.topics dd{margin:0}}
 
 .route{list-style:none;margin:1rem 0 0;padding:0;counter-reset:s;border-top:1px solid var(--rule)}
 .route li{counter-increment:s;display:grid;grid-template-columns:2.5rem 1fr;border-bottom:1px solid var(--rule);padding:1.25rem 0}
@@ -87,6 +80,7 @@ h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
 .doc table{display:block;overflow-x:auto;border-collapse:collapse;font-size:.9375rem;line-height:1.65;margin:1rem 0 1.5rem}
 .doc th,.doc td{text-align:start;vertical-align:top;padding:.6rem 1rem .6rem 0;border-bottom:1px solid var(--rule);min-width:8.5rem}
 .doc th{font-weight:700;border-bottom:2px solid var(--ink)}
+.doc img{display:block;width:100%;max-width:30rem;height:auto;margin:1rem 0}
 .doc code{font-size:.9em}
 .doc blockquote{margin:0 0 1rem;padding:1rem 1.125rem;background:var(--tint);border-radius:.75rem}
 .doc blockquote p:last-child{margin:0}
