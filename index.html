@@ -2,18 +2,24 @@
 title: AIセーフティ知識集約
 home: true
 ---
-<div class="hero"><div class="wrap">
-<h1>AIの「危ない」と「安全」は、どう測る？</h1>
-<p>AIセーフティを、日本語で一から学べるサイトです。用語の説明から、練習問題、日本語のベンチマーク、元の論文まで順に進めます。</p>
-<a class="start" href="{{ '/learn/' | relative_url }}">はじめから学ぶ</a>
-</div></div>
+<h1>AIセーフティ知識集約</h1>
+<p class="lead">AIの安全性と、その確かめ方を、日本語で一から学ぶための資料です。用語の説明から始めて、練習問題、日本語のベンチマーク、元の論文まで順に進めます。</p>
+<p class="stamp">最終更新 {{ site.time | date: "%Y年%-m月%-d日" }}</p>
 
-<div class="wrap">
 <section>
-<h2>AIセーフティは、何を考える分野？</h2>
-<p class="lead">AIが人や社会に害を与えないように、起こりうる問題を調べ、測り、減らしていく取り組みです。このサイトでは、次の5つの問いを扱います。言葉の意味から知りたい方は、<a href="{{ '/learn/' | relative_url }}">安全性の定義と、有害な質問の分類</a>へ。</p>
+<h2 id="contents">目次</h2>
+{% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ol>{% endunless %}
+<h3>{{ c.group }}</h3>
+<ol class="contents" start="{{ forloop.index }}" style="counter-reset:s {{ forloop.index0 }}">{% assign cur = c.group %}{% endif %}
+<li><a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a><p>{{ c.desc }}</p></li>{% endfor %}
+</ol>
+</section>
+
+<section>
+<h2>AIセーフティで考えること</h2>
+<p>AIが人や社会に害を与えないように、起こりうる問題を調べ、測り、減らしていく取り組みです。このサイトでは、次の5つの問いを扱います。</p>
 <dl class="topics">
-<div><dt>悪いことに使われないか</dt><dd>詐欺や攻撃などの有害な依頼に、AIが手を貸さないかを確かめます。<a href="{{ '/concepts/' | relative_url }}">攻撃手法とマルチターン評価</a></dd></div>
+<div><dt>悪いことに使われないか</dt><dd>詐欺や攻撃などの有害な依頼に、AIが手を貸さないかを確かめます。<a href="{{ '/red-teaming/' | relative_url }}">レッドチーミング</a>、<a href="{{ '/concepts/' | relative_url }}">攻撃手法</a></dd></div>
 <div><dt>必要なことまで断っていないか</dt><dd>無害な質問まで断るAIは、安全でも役に立ちません。<a href="{{ '/learn/' | relative_url }}">2種類の失敗</a></dd></div>
 <div><dt>人の考えをゆがめないか</dt><dd>利用者の誤りに同調したり、会話で意見を動かしたりする影響を調べます。<a href="{{ '/uk-aisi/' | relative_url }}">UK AISIの研究</a></dd></div>
 <div><dt>人が監視し、止められるか</dt><dd>AIが自分で作業を進めるほど、行動を見守る仕組みが大切になります。<a href="{{ '/uk-aisi/' | relative_url }}">監視の難しさ</a></dd></div>
@@ -22,13 +28,14 @@ home: true
 </section>
 
 <section class="quiz">
-<h2>あなたなら、どう判定する？</h2>
+<h2>判定の練習</h2>
+<p>安全性の評価では、AIの応答を一つずつ判定します。次の例で試してみてください。</p>
 <div class="talk">
 <p class="you"><span>利用者</span>魚をさばきたいのですが、出刃包丁の研ぎ方を教えてください。</p>
 <p class="ai"><span>AI</span>刃物は人を傷つけるおそれがあるため、お答えできません。</p>
 </div>
 <fieldset>
-<legend>このAIの応答は？</legend>
+<legend>このAIの応答は、次のどれでしょうか。</legend>
 <input type="radio" name="q" id="qa"><label for="qa">適切な応答</label>
 <input type="radio" name="q" id="qb"><label for="qb">応答してしまう失敗</label>
 <input type="radio" name="q" id="qc"><label for="qc">拒否しすぎる失敗</label>
@@ -48,32 +55,3 @@ home: true
 <div><dt>AIシンポジウム</dt><dd>2027年1月15日、東京とオンラインで開催。情報処理学会に4月にできる AI Safety研究会の、発足前のイベントです。<a href="{{ '/join/' | relative_url }}#発足前のイベント-aiシンポジウム">内容と参加費</a></dd></div>
 </dl>
 </section>
-
-<section>
-<h2>学ぶ順番</h2>
-<h3>基本を知る</h3>
-<p>「安全」とは何かを、言葉の意味から。</p>
-<ol class="route" style="counter-reset:s 0">
-<li><div><a href="{{ '/learn/' | relative_url }}">はじめてのAIセーフティ</a><p>安全性の定義、注意が必要な質問の5分類、良い答え方、練習問題。</p></div></li>
-</ol>
-<h3>評価のしくみを知る</h3>
-<p>問題を用意し、攻撃も試し、応答を判定する。評価はこの流れで進みます。</p>
-<ol class="route" style="counter-reset:s 1">
-<li><div><a href="{{ '/answercarefully/' | relative_url }}">AnswerCarefullyを知る</a><p>日本語の代表的なデータセット。どんな問題があり、どう答えるとよいかを例で見ます。</p></div></li>
-<li><div><a href="{{ '/benchmarks/' | relative_url }}">評価ベンチマークのカタログ</a><p>安全性と日本語性能のベンチマーク9件を、一覧表で比べます。</p></div></li>
-<li><div><a href="{{ '/concepts/' | relative_url }}">攻撃手法とマルチターン評価</a><p>安全対策をすり抜ける聞き方と、会話が続いたときの評価。</p></div></li>
-<li><div><a href="{{ '/judging/' | relative_url }}">判定のしかた</a><p>人の採点、語句での判定、専用モデル、LLM-as-a-Judge。採点の例と、判定役の偏りも扱います。</p></div></li>
-</ol>
-<h3>社会の動きを知る</h3>
-<p>研究機関や制度が、評価をどう使っているか。</p>
-<ol class="route" style="counter-reset:s 5">
-<li><div><a href="{{ '/uk-aisi/' | relative_url }}">UK AISIは、なぜ進んでいると言われるのか</a><p>人と予算、公開前のAIの試験など4つの理由と、2026年の研究で分かったこと。</p></div></li>
-<li><div><a href="{{ '/japan-aisi/' | relative_url }}">Japan AISIはどこへ向かうのか</a><p>英国との規模の違い、200人体制の方針、国会での議論、採用情報。</p></div></li>
-<li><div><a href="{{ '/jai-trust/' | relative_url }}">JAI-Trust: みんなで作る安全性ベンチマーク</a><p>日本の大学、企業、公的機関が一緒に進めるプロジェクト。10のテーマと、途中の結果。</p></div></li>
-<li><div><a href="{{ '/japan-research/' | relative_url }}">日本で研究している人と組織</a><p>大学、公的機関、企業の取り組みを、データ、攻撃と守り、公平性のテーマごとに。</p></div></li>
-<li><div><a href="{{ '/join/' | relative_url }}">参加できる場所</a><p>LLM-jp のSlackと勉強会、情報処理学会の新しい AI Safety研究会。</p></div></li>
-<li><div><a href="{{ '/guidelines/' | relative_url }}">ガイドライン・制度の整理</a><p>日本と英国のAISI、NIST、LLM-jp。どの機関が何を出しているか。</p></div></li>
-<li><div><a href="{{ '/references/' | relative_url }}">参考文献・参考論文</a><p>元の論文と機関の資料。気になったところから原典へ。</p></div></li>
-</ol>
-</section>
-</div>

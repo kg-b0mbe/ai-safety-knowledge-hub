@@ -12,32 +12,60 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# 読む順番（各ページの「次に読む」に使います）
+# 読む順番。目次、章の一覧、「次に読む」は、ここから作られます
 course:
   - path: learn
     title: はじめてのAIセーフティ
+    group: 基本を知る
+    desc: 安全性の定義、注意が必要な質問の5分類、良い答え方、練習問題。
   - path: answercarefully
     title: AnswerCarefullyを知る
+    group: 評価のしくみを知る
+    desc: 日本語の代表的なデータセット。どんな問題があり、どう答えるとよいかを例で見ます。
   - path: benchmarks
     title: 評価ベンチマークのカタログ
+    group: 評価のしくみを知る
+    desc: 安全性と日本語性能のベンチマーク9件を、一覧表で比べます。
+  - path: red-teaming
+    title: "レッドチーミング: わざと攻撃して確かめる"
+    group: 評価のしくみを知る
+    desc: 攻撃する人の立場でAIを試し、弱点を見つけて直す。進め方と、試す前に守ること。
   - path: concepts
     title: 攻撃手法とマルチターン評価
+    group: 評価のしくみを知る
+    desc: 安全対策をすり抜ける聞き方と、会話が続いたときの評価。
   - path: judging
     title: 判定のしかた
+    group: 評価のしくみを知る
+    desc: 人の採点、語句での判定、専用モデル、LLM-as-a-Judge。採点の例と、判定役の偏りも扱います。
   - path: uk-aisi
     title: UK AISIは、なぜ進んでいると言われるのか
+    group: 社会の動きを知る
+    desc: 人と予算、公開前のAIの試験など4つの理由と、2026年の研究で分かったこと。
   - path: japan-aisi
     title: Japan AISIはどこへ向かうのか
+    group: 社会の動きを知る
+    desc: 英国との規模の違い、200人体制の方針、国会での議論、採用情報。
   - path: jai-trust
     title: "JAI-Trust: みんなで作る安全性ベンチマーク"
+    group: 社会の動きを知る
+    desc: 日本の大学、企業、公的機関が一緒に進めるプロジェクト。10のテーマと、途中の結果。
   - path: japan-research
     title: 日本で研究している人と組織
+    group: 社会の動きを知る
+    desc: 大学、公的機関、企業の取り組みを、データ、攻撃と守り、公平性のテーマごとに。
   - path: join
     title: 参加できる場所
+    group: 社会の動きを知る
+    desc: LLM-jp のSlackと勉強会、情報処理学会の新しい AI Safety研究会。
   - path: guidelines
     title: ガイドライン・制度の整理
+    group: 社会の動きを知る
+    desc: 日本と英国のAISI、NIST、LLM-jp。どの機関が何を出しているか。
   - path: references
     title: 参考文献・参考論文
+    group: 社会の動きを知る
+    desc: 元の論文と機関の資料。気になったところから原典へ。
 
 defaults:
   - scope:
