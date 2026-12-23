@@ -26,6 +26,8 @@ course:
     title: 判定のしかた
   - path: uk-aisi
     title: UK AISIは何を進めているのか
+  - path: japan-aisi
+    title: Japan AISIはどこへ向かうのか
   - path: guidelines
     title: ガイドライン・制度の整理
   - path: references
