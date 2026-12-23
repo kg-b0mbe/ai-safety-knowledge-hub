@@ -81,6 +81,7 @@ h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
 .doc th,.doc td{text-align:start;vertical-align:top;padding:.6rem 1rem .6rem 0;border-bottom:1px solid var(--rule);min-width:8.5rem}
 .doc th{font-weight:700;border-bottom:2px solid var(--ink)}
 .doc img{display:block;width:100%;max-width:30rem;height:auto;margin:1rem 0}
+.doc td:first-child a{overflow-wrap:normal}
 .doc code{font-size:.9em}
 .doc blockquote{margin:0 0 1rem;padding:1rem 1.125rem;background:var(--tint);border-radius:.75rem}
 .doc blockquote p:last-child{margin:0}
@@ -104,5 +105,5 @@ h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
 }
 .site-foot{margin-top:4.5rem;padding-block:1.5rem 2.5rem;font-size:.875rem;color:var(--quiet);border-top:1px solid var(--rule)}
 .site-foot p{margin:.25rem 0}
-@media (max-width:40rem){.doc table{font-size:.8125rem}.doc th,.doc td{min-width:0;padding-inline-end:.6rem}.doc td:first-child{width:36%}}
+@media (max-width:40rem){.doc table{font-size:.8125rem}.doc th,.doc td{min-width:0;padding-inline-end:.6rem}.doc td:first-child{width:28%}}
 @media print{.site-head nav,.toc,.skip{display:none}}

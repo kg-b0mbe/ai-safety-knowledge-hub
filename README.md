@@ -8,8 +8,8 @@ AIの安全性と出力評価について学ぶための知識を集約し、継
 
 ## 目次
 
-- [はじめての安全性評価](learn/README.md)
-  - 2種類の失敗、採点のしかた、判定の練習問題、基本の用語
+- [はじめてのAIセーフティ](learn/README.md)
+  - 安全性の定義、注意が必要な質問の分類、良い答え方、採点のしかた、練習問題
 - [評価ベンチマークのカタログ](benchmarks/README.md)
   - StrongREJECT、AnswerCarefully、JMT-Safety、日本語安全性境界テスト、llm-jp-eval ほか、日本語の評価ベンチマークを中心に整理
 - [攻撃手法と評価の考え方](concepts/README.md)
