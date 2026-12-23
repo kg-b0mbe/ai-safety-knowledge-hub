@@ -13,6 +13,7 @@ AIの安全性に関わる国内外のガイドラインや制度、取り組み
 - **発行元・主体**: 英国の AI Security Institute（2025年2月に AI Safety Institute から改称）
 - **要点**: 先端AIモデルの評価に関するレポートを継続的に公開している。モデル評価の実務を知るうえで参考になる資料が多い
 - **リンク**: <https://www.aisi.gov.uk/>
+- **解説**: [UK AISIは何を進めているのか](../uk-aisi/README.md)
 
 ## NIST AI Risk Management Framework（AI RMF）
 
