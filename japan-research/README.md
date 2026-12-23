@@ -74,12 +74,17 @@ AIの安全性は、日本でも大学、公的機関、企業が研究してい
 - **NTTドコモビジネス**: 日本語向けのガードレール「chakoshi」を開発（[NLP2025 P7-7](https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/P7-7.pdf)、[NLP2026 B2-1](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B2-1.pdf)）
 - **NTTドコモ**: 安全性の判定で、人とLLMの結果がどこで食い違うかを分析（[JSAI2026](https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_4E5GS11b03/_pdf/-char/ja)）
 
-### そのほかの企業
+### 論文を発表しているそのほかの企業
 
 - **ARISE**: 日本語に特化したガードレールモデルを開発し、オープンソースで公開（NLP2026 B2-15）
+- **セコム IS研究所**: 夫婦で1台の対話型AIを共有したとき、一方の秘密をもう一方に話してしまわないかを、58の場面で試した予備評価（[NLP2026 B4-9](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B4-9.pdf)）
+
+### 技術や調査を公開している企業
+
+学会の論文ではなく、技術資料や調査記事で取り組みを公開している例です。
+
 - **富士通**: LLMの弱点を調べる技術と、ガードレールを開発（[2026年8月の講演資料](https://www-uf01.ufinity.jp/ssken/cabinets/cabinet_files/download/62/522c42bb055bbce6f815dd43f9a3bac6?frame_id=89https%3A%2F%2Fwww-uf01.ufinity.jp%2Fssken%2Fcabinets%2Fcabinet_files%2Fdownload%2F62%2F522c42bb055bbce6f815dd43f9a3bac6%3Fframe_id%3D89)）
-- **セコム**: 対話型AIが秘密を漏らすリスクの評価を検討（NLP2026 B4-9）
-- **トレンドマイクロ**: AIエージェントが不正に道具を使うリスクへの対策。国の懸賞金事業 [GENIAC-PRIZE](https://www.nedo.go.jp/news/press/AA5_101923) の安全性領域で3位
+- **トレンドマイクロ**: AIエージェントが使う道具（MCPサーバ）の弱点を調べ、[調査記事](https://www.trendmicro.com/ja_jp/research/26/f/hunt-them-all-an-ai-powered-vulnerability-sweep-of-19-000-mcp-servers.html)を公開。不正に道具を使うリスクへの対策で、国の懸賞金事業 [GENIAC-PRIZE](https://www.nedo.go.jp/news/press/AA5_101923) の安全性領域3位
 
 ## 研究に触れるには
 
