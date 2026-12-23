@@ -42,9 +42,21 @@
 
 ### Capability Changes Under Safety-Alignment Removal: A Stage-Resolved Study of LLMs
 
-- **著者・発表先**: 綿岡晃輝 ほか。ICLR 2027 採択（OpenReview）
+- **著者・発表先**: Huy H. Nguyen、Yusuke Yamauchi、綿岡晃輝（SB Intuitions）。ICLR 2027 採択
 - **リンク**: <https://openreview.net/forum?id=srB3lzJVqR>
 - **要点**: 安全性アライメントを除去するファインチューニングについて、攻撃成功率だけではモデルの変化を捉えきれないことを示した研究。除去後の攻撃成功率は88〜97%に達する一方、性能の変化はモデルや工程ごとに異なり、防御を施しても元の水準まで戻らない場合や、評価プロトコルの違いで差の見え方が変わる場合があることを報告している。
+
+### Refusal in Language Models Is Mediated by a Single Direction
+
+- **著者・発表先**: Andy Arditi ほか（arXiv:2406.11717）
+- **リンク**: <https://arxiv.org/abs/2406.11717>
+- **要点**: 公開されている13の対話モデルで、断る働きが内部のほぼ一つの方向に集まっていることを示し、今の安全性の学習はもろいと結論づけた。
+
+### Uncensored Open-weight Models: Redistribution as the Persistence Layer
+
+- **著者・発表先**: 10a Labs（Juliette Garcia ほか、arXiv:2609.05241）
+- **リンク**: <https://arxiv.org/abs/2609.05241>
+- **要点**: 無検閲モデル3,471件と、その複製8,164件を特定し、元のモデルを消しても複製が残ることを示した。
 
 ### Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
 

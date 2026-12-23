@@ -2,17 +2,29 @@
 title: AIセーフティ知識集約
 home: true
 ---
-<h1>AIセーフティ知識集約</h1>
-<p class="lead">AIの安全性と、その確かめ方を、日本語で一から学ぶための資料です。用語の説明から始めて、練習問題、日本語のベンチマーク、元の論文まで順に進めます。</p>
-<p class="stamp">最終更新 {{ site.time | date: "%Y年%-m月%-d日" }}</p>
+<h1>AIの安全対策は、<br>外せてしまう。</h1>
+<div class="lead">
+<p>有害な依頼を断る仕組みを取り除いた「無検閲モデル」が、数多く出回っています。仕組みが残っているAIでも、聞き方を変えるだけで、すり抜けられることがあります。</p>
+<p>安全なはず、では済みません。何が危ないのか、どう確かめ、どう守るのか。このサイトでは、AIの安全性を日本語で一から学べます。</p>
+</div>
 
 <section>
-<h2 id="contents">目次</h2>
+<h2>いま、起きていること</h2>
+<dl class="topics">
+<div><dt>取り除かれる</dt><dd>断る仕組みを外したモデルが、2024年1月からの約2年で3,471件見つかりました。その複製は8,164件です。<a href="{{ '/uncensored/' | relative_url }}">無検閲モデル</a></dd></div>
+<div><dt>わずかな手間で崩れる</dt><dd>悪意のある例を10件学ばせただけで、安全対策が崩れたという研究があります。<a href="{{ '/uncensored/' | relative_url }}#なぜ外せてしまうのか">なぜ外せるのか</a></dd></div>
+<div><dt>すり抜けられる</dt><dd>英国の政府機関が試験したすべてのAIで、対策をすり抜ける方法が見つかりました。ただし、必要な手間は増えています。<a href="{{ '/uk-aisi/' | relative_url }}#安全対策は強くなったが破れないわけではない">試験の結果</a></dd></div>
+</dl>
+</section>
+
+<section>
+<h2 id="contents">学ぶ順番</h2>
 {% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ol>{% endunless %}
 <h3>{{ c.group }}</h3>
 <ol class="contents" start="{{ forloop.index }}" style="counter-reset:s {{ forloop.index0 }}">{% assign cur = c.group %}{% endif %}
 <li><a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a><p>{{ c.desc }}</p></li>{% endfor %}
 </ol>
+<p class="stamp">最終更新 {{ site.time | date: "%Y年%-m月%-d日" }}</p>
 </section>
 
 <section>

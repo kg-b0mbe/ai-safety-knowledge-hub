@@ -47,6 +47,7 @@ AIの安全性は、日本でも大学、公的機関、企業が研究してい
 
 - **評価データ**: JMT-Safety、日本語安全性境界テスト、日本語のガードレールを評価する WildGuardTestJP（NLP2026 B9-1）
 - **判定役の研究**: LLMが自分の回答を高く評価する「自己選好バイアス」を測った（[arXiv:2410.21819](https://arxiv.org/abs/2410.21819)）
+- **安全対策を取り除く問題**: 取り除いたときに能力がどう変わるかを、段階ごとに調べた（[ICLR 2027 採択](https://openreview.net/forum?id=srB3lzJVqR)、[解説](../uncensored/README.md)）
 
 ### リクルート（Megagon Labs）
 
