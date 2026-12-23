@@ -11,7 +11,7 @@
 | 予算 | 3.8億円（令和6年度補正） | 年6,600万ポンド（約136億円、2026年12月のレート） |
 | 特徴 | 評価のガイドや基準づくりから始まった | 公開前のAIを、自ら試験してきた |
 
-年度や数え方が違うため、単純には比べられませんが、規模の差は大きく、日本政府の資料も、日本の予算と人員は英米より圧倒的に少ないと認めています。米国の研究機関 CSIS は、各国の同種の機関の年間予算が1,000万ドル前後なのに対し、UK AISI は例外的に大きいと分析しています。
+年度や数え方が違うため、単純には比べられませんが、規模の差は大きく、日本政府の資料も、日本の予算と人員は英米より圧倒的に少ないと認めています。米国の研究機関 CSIS は2024年10月の分析で、各国の同種の機関の年間予算が1,000万ドル前後なのに対し、UK AISI は例外的に大きいと述べています。
 
 出典: [内閣府の資料（2026年4月）](https://www8.cao.go.jp/cstp/ai/aisi/3kai/renrakukaigi_manager/shiryo1_1.pdf)、[UK AISI](https://www.aisi.gov.uk/about)、[CSIS](https://www.csis.org/analysis/ai-safety-institute-international-network-next-steps-and-recommendations)
 
