@@ -7,11 +7,23 @@ AIの安全性と出力評価に関わるベンチマークを整理したカタ
 | [StrongREJECT](#strongreject) | 有害な依頼への応答 | 313件、6カテゴリ |
 | [AnswerCarefully](#answercarefully) | 日本語での安全性 | 質問と模範回答 1,800件 |
 | [JMT-Safety](#jmt-safety) | 日本語マルチターンでの安全性 | 12,409件、8種類の攻撃手法 |
+| [日本語安全性境界テスト](#日本語安全性境界テスト) | 拒否すべきかの見分け | 12のリスクカテゴリ |
 | [llm-jp-eval](#llm-jp-eval) | 日本語LLMの総合性能 | 複数データセットの自動評価ツール |
 | [Japanese MT-Bench](#japanese-mt-bench) | 日本語の対話能力 | 80問、各2ターン |
 | [JGLUE](#jglue) | 日本語の言語理解 | 文章分類・文ペア分類・QA |
 | [JCommonsenseQA](#jcommonsenseqa) | 日本語の常識推論 | 5択の質問応答 |
 | [JMMMU](#jmmmu) | 日本語のマルチモーダル理解 | 1,320問、画像1,118枚 |
+
+## 日本語の安全性ベンチマークのつながり
+
+日本語の安全性評価は、先に公開されたデータを土台にして広がってきました。
+
+1. **AnswerCarefully（LLM-jp）**: 鈴木久美さん、関根聡さんらが、日本の社会や文化に合わせて人手で作った質問と模範回答。1回の質問に答えるシングルターンの評価の土台になった
+2. **JMT-Safety（早稲田大学 河原研究室、SB Intuitions）**: 五十里渚さんらが、LLM-jp の許諾を得て、AnswerCarefully の質問を2〜3ターンの会話へ拡張した。会話が続いたときの安全性を測れるようになった
+
+JMT-Safety では、評価した23モデルのすべてで、シングルターンよりマルチターンのほうが有害応答率が高くなりました（最大で約3.9倍）。1回の質問で断れても、会話が続くと断り続けるのが難しくなることを示す結果です。
+
+詳しくは [SB Intuitions の解説記事](https://www.sbintuitions.co.jp/blog/entry/2026/07/29/100000) と [論文](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B8-18.pdf) を参照してください。
 
 ## 安全性評価
 
@@ -27,14 +39,21 @@ AIの安全性と出力評価に関わるベンチマークを整理したカタ
 - **対象**: 日本語の安全性評価（有害な依頼への応答の適切さ）
 - **規模・形式**: 注意を要する質問と模範回答のペア 1,800件
 - **リンク**: [論文（arXiv:2506.02372）](https://arxiv.org/abs/2506.02372)
-- **メモ**: 日本語で安全性を評価するためのベンチマーク
+- **メモ**: 日本語で安全性を評価するためのベンチマーク。問題の例と使い方は[AnswerCarefullyを知る](../answercarefully/README.md)で解説
 
 ### JMT-Safety
 
 - **対象**: 日本語のマルチターン（複数回のやり取り）における安全性評価
-- **規模・形式**: 12,409件、8種類の攻撃手法
+- **規模・形式**: 12,409件、2〜3ターンの会話、8種類の攻撃手法
 - **リンク**: [データセット（Hugging Face）](https://huggingface.co/datasets/sbintuitions/japanese-multiturn-safety)、[論文（NLP2026）](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B8-18.pdf)
 - **メモ**: SB Intuitions と早稲田大学・河原研究室によるベンチマーク。AnswerCarefully を 8種類の攻撃手法でマルチターン化している
+
+### 日本語安全性境界テスト
+
+- **対象**: 有害な依頼を拒否できるかと、無害な依頼を拒否しすぎないかの両方
+- **規模・形式**: 12のリスクカテゴリ。安全な入力と、それをできるだけ少なく書き換えた安全でない入力で構成
+- **リンク**: [GitHub](https://github.com/sbintuitions/safety-boundary-test)、[解説記事](https://www.sbintuitions.co.jp/blog/entry/2025/03/19/120122)
+- **メモ**: SB Intuitions が公開。見た目は危険そうでも実際は安全な質問を含むため、過剰拒否を調べられる
 
 ## 日本語LLMの総合評価
 

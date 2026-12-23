@@ -12,6 +12,27 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+# 読む順番（各ページの「次に読む」に使います）
+course:
+  - path: learn
+    title: はじめてのAIセーフティ
+  - path: answercarefully
+    title: AnswerCarefullyを知る
+  - path: benchmarks
+    title: 評価ベンチマークのカタログ
+  - path: concepts
+    title: 攻撃手法とマルチターン評価
+  - path: judging
+    title: 判定のしかた
+  - path: uk-aisi
+    title: UK AISIは何を進めているのか
+  - path: japan-aisi
+    title: Japan AISIはどこへ向かうのか
+  - path: guidelines
+    title: ガイドライン・制度の整理
+  - path: references
+    title: 参考文献・参考論文
+
 defaults:
   - scope:
       path: ""

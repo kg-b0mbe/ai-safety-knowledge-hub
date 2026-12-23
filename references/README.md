@@ -46,6 +46,30 @@
 - **リンク**: <https://openreview.net/forum?id=srB3lzJVqR>
 - **要点**: 安全性アライメントを除去するファインチューニングについて、攻撃成功率だけではモデルの変化を捉えきれないことを示した研究。除去後の攻撃成功率は88〜97%に達する一方、性能の変化はモデルや工程ごとに異なり、防御を施しても元の水準まで戻らない場合や、評価プロトコルの違いで差の見え方が変わる場合があることを報告している。
 
+### Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+
+- **著者・発表先**: Lianmin Zheng ほか（arXiv:2306.05685）
+- **リンク**: <https://arxiv.org/abs/2306.05685>
+- **要点**: 応答の採点をLLMに任せる方法を検証した論文。GPT-4 の判定は人の好みと80％以上一致した。一方で、提示順や回答の長さなどによる偏りも整理している。
+
+### Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations
+
+- **著者・発表先**: Hakan Inan ほか（arXiv:2312.06674）
+- **リンク**: <https://arxiv.org/abs/2312.06674>
+- **要点**: 利用者の入力とAIの応答の両方を、安全上のリスクの分類に沿って判定するモデルを提案した。
+
+### Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts
+
+- **著者・発表先**: Hongyu Chen、Seraphina Goldfarb-Tarrant（arXiv:2503.09347）
+- **リンク**: <https://arxiv.org/abs/2503.09347>
+- **要点**: 安全性の判定にLLMを使うとき、繰り返しの一貫性や、言い回しによる影響を調べた。謝る表現があるだけで、判定が大きく偏る場合があることを示した。
+
+### llm-jp-judge: 日本語LLM-as-a-Judge評価ツール
+
+- **著者・発表先**: 中山功太、児玉貴志、鈴木久美、宮尾祐介、関根聡（NLP2025 Q2-4）
+- **リンク**: <https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q2-4.pdf>
+- **要点**: 品質、対話、安全性の自動採点をまとめて行える日本語のツール。人の採点と比べ、結果の妥当性も確かめている。
+
 ## 機関のレポート・資料
 
 ### AISI Frontier AI Trends Report (2025)

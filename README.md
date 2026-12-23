@@ -8,18 +8,23 @@ AIの安全性と出力評価について学ぶための知識を集約し、継
 
 ## 目次
 
-- [評価ベンチマークのカタログ](benchmarks/README.md)
-  - StrongREJECT、AnswerCarefully、JMT-Safety、llm-jp-eval ほか、日本語の評価ベンチマークを中心に整理
-- [攻撃手法と評価の考え方](concepts/README.md)
-  - PAIR、TAP、Crescendo などの攻撃手法、マルチターン攻撃の評価、LLM-as-a-Judge のバイアス、安全性を循環として捉える考え方
-- [ガイドライン・制度の整理](guidelines/README.md)
-  - Japan AISI、UK AISI、NIST AI Risk Management Framework、LLM-jp 安全性ワーキンググループ
-- [参考文献・参考論文](references/README.md)
-  - StrongREJECT、AnswerCarefully、PAIR、TAP、Crescendo、JMT-Safety などの論文と、UK AISI や LLM-jp の公開資料
+### 基本を知る
 
-## 著者について
+1. [はじめてのAIセーフティ](learn/README.md): 安全性の定義、注意が必要な質問の5分類、良い答え方、練習問題。
 
-山田慧史。データサイエンティスト。ローカルLLMと、その安全性・出力評価に関心を持って取り組んでいます。このリポジトリは個人の活動として作成・更新しています。
+### 評価のしくみを知る
+
+2. [AnswerCarefullyを知る](answercarefully/README.md): 日本語の代表的なデータセット。どんな問題があり、どう答えるとよいかを例で見ます。
+3. [評価ベンチマークのカタログ](benchmarks/README.md): 安全性と日本語性能のベンチマーク9件を、一覧表で比べます。
+4. [攻撃手法とマルチターン評価](concepts/README.md): 安全対策をすり抜ける聞き方と、会話が続いたときの評価。
+5. [判定のしかた](judging/README.md): 人の採点、語句での判定、専用モデル、LLM-as-a-Judge。採点の例と、判定役の偏りも扱います。
+
+### 社会の動きを知る
+
+6. [UK AISIは何を進めているのか](uk-aisi/README.md): 監視の難しさ、評価中の事案、人への影響。2026年の動きを解説します。
+7. [Japan AISIはどこへ向かうのか](japan-aisi/README.md): 英国との規模の違い、200人体制の方針、国会での議論、採用情報。
+8. [ガイドライン・制度の整理](guidelines/README.md): 日本と英国のAISI、NIST、LLM-jp。どの機関が何を出しているか。
+9. [参考文献・参考論文](references/README.md): 元の論文と機関の資料。気になったところから原典へ。
 
 ## ライセンス
 

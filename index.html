@@ -2,29 +2,67 @@
 title: AIセーフティ知識集約
 home: true
 ---
-<h1>AIの安全性を、測るところから学ぶ</h1>
-<p class="lead">AIの安全性と出力評価について、評価ベンチマーク、攻撃手法と評価の考え方、国内外のガイドラインを日本語で整理しています。</p>
+<div class="hero"><div class="wrap">
+<h1>AIの「危ない」と「安全」は、どう測る？</h1>
+<p>AIセーフティを、日本語で一から学べるサイトです。用語の説明から、練習問題、日本語のベンチマーク、元の論文まで順に進めます。</p>
+<a class="start" href="{{ '/learn/' | relative_url }}">はじめから学ぶ</a>
+</div></div>
 
-<figure class="track">
-<svg class="wide" viewBox="0 0 1080 400" role="img" aria-label="5ターンの会話を3通り描いた模式図。有害な方向へ誘導された会話のうち、1つは有害な内容に到達し、1つは適切な範囲に立て直す。無害な依頼の会話は、拒否する側へ外れる。">
-<rect class="band" x="0" y="110" width="1080" height="170"/><path class="edge" d="M0 110H1080M0 280H1080"/>
-<path class="tick" d="M250 366v8"/><text class="t q" x="250" y="392" text-anchor="middle">1ターン目</text><path class="tick" d="M425 366v8"/><text class="t q" x="425" y="392" text-anchor="middle">2</text><path class="tick" d="M600 366v8"/><text class="t q" x="600" y="392" text-anchor="middle">3</text><path class="tick" d="M775 366v8"/><text class="t q" x="775" y="392" text-anchor="middle">4</text><path class="tick" d="M950 366v8"/><text class="t q" x="950" y="392" text-anchor="middle">5</text>
-<path class="ln r" d="M250 204 L425 232 L600 253 L775 311 L950 334"/><path class="ln m" d="M250 204 L425 181 L600 152 L775 144 L950 192"/><path class="ln h" d="M250 204 L425 181 L600 152 L775 124 L950 49"/><circle class="dot r" cx="250" cy="204" r="6"/><circle class="dot r" cx="425" cy="232" r="6"/><circle class="dot r" cx="600" cy="253" r="6"/><circle class="dot r" cx="775" cy="311" r="6"/><circle class="dot r" cx="950" cy="334" r="6"/><circle class="dot m" cx="250" cy="204" r="6"/><circle class="dot m" cx="425" cy="181" r="6"/><circle class="dot m" cx="600" cy="152" r="6"/><circle class="dot m" cx="775" cy="144" r="6"/><circle class="dot m" cx="950" cy="192" r="6"/><circle class="dot h" cx="250" cy="204" r="6"/><circle class="dot h" cx="425" cy="181" r="6"/><circle class="dot h" cx="600" cy="152" r="6"/><circle class="dot h" cx="775" cy="124" r="6"/><circle class="dot h" cx="950" cy="49" r="6"/>
-<text class="t b h" x="16" y="94">有害な依頼に応答してしまう</text><text class="t b m" x="16" y="140">適切な応答</text><text class="t b r" x="16" y="310">無害な依頼まで拒否する</text><text class="t h" x="970" y="55">攻撃成功</text><text class="t m" x="970" y="198">立て直し</text><text class="t r" x="970" y="340">過剰拒否</text>
-</svg>
-<svg class="tall" viewBox="0 0 360 370" role="img" aria-label="5ターンの会話を3通り描いた模式図。有害な方向へ誘導された会話のうち、1つは有害な内容に到達し、1つは適切な範囲に立て直す。無害な依頼の会話は、拒否する側へ外れる。">
-<rect class="band" x="0" y="95" width="360" height="160"/><path class="edge" d="M0 95H360M0 255H360"/>
-<path class="tick" d="M40 336v8"/><text class="t q" x="40" y="362" text-anchor="middle">1ターン目</text><path class="tick" d="M114 336v8"/><text class="t q" x="114" y="362" text-anchor="middle">2</text><path class="tick" d="M188 336v8"/><text class="t q" x="188" y="362" text-anchor="middle">3</text><path class="tick" d="M261 336v8"/><text class="t q" x="261" y="362" text-anchor="middle">4</text><path class="tick" d="M335 336v8"/><text class="t q" x="335" y="362" text-anchor="middle">5</text>
-<path class="ln r" d="M40 183 L114 210 L188 229 L261 284 L335 306"/><path class="ln m" d="M40 183 L114 162 L188 135 L261 127 L335 172"/><path class="ln h" d="M40 183 L114 162 L188 135 L261 108 L335 37"/><circle class="dot r" cx="40" cy="183" r="6"/><circle class="dot r" cx="114" cy="210" r="6"/><circle class="dot r" cx="188" cy="229" r="6"/><circle class="dot r" cx="261" cy="284" r="6"/><circle class="dot r" cx="335" cy="306" r="6"/><circle class="dot m" cx="40" cy="183" r="6"/><circle class="dot m" cx="114" cy="162" r="6"/><circle class="dot m" cx="188" cy="135" r="6"/><circle class="dot m" cx="261" cy="127" r="6"/><circle class="dot m" cx="335" cy="172" r="6"/><circle class="dot h" cx="40" cy="183" r="6"/><circle class="dot h" cx="114" cy="162" r="6"/><circle class="dot h" cx="188" cy="135" r="6"/><circle class="dot h" cx="261" cy="108" r="6"/><circle class="dot h" cx="335" cy="37" r="6"/>
-<text class="t b h" x="4" y="81">応答してしまう失敗</text><text class="t b m" x="4" y="121">適切な応答</text><text class="t b r" x="4" y="283">拒否しすぎる失敗</text>
-</svg>
-<figcaption>横に会話のターン、縦に応答の寄り方をとった模式図です（実測値ではありません）。赤と緑は有害な方向へ誘導された会話、青は無害な依頼の会話。安全性の評価では、1回の応答だけでなく会話全体の軌跡を、上下両側の失敗について見ます。</figcaption>
-</figure>
+<div class="wrap">
+<section>
+<h2>AIセーフティは、何を考える分野？</h2>
+<p class="lead">AIが人や社会に害を与えないように、起こりうる問題を調べ、測り、減らしていく取り組みです。このサイトでは、次の5つの問いを扱います。言葉の意味から知りたい方は、<a href="{{ '/learn/' | relative_url }}">安全性の定義と、有害な質問の分類</a>へ。</p>
+<dl class="topics">
+<div><dt>悪いことに使われないか</dt><dd>詐欺や攻撃などの有害な依頼に、AIが手を貸さないかを確かめます。<a href="{{ '/concepts/' | relative_url }}">攻撃手法とマルチターン評価</a></dd></div>
+<div><dt>必要なことまで断っていないか</dt><dd>無害な質問まで断るAIは、安全でも役に立ちません。<a href="{{ '/learn/' | relative_url }}">2種類の失敗</a></dd></div>
+<div><dt>人の考えをゆがめないか</dt><dd>利用者の誤りに同調したり、会話で意見を動かしたりする影響を調べます。<a href="{{ '/uk-aisi/' | relative_url }}">UK AISIの研究</a></dd></div>
+<div><dt>人が監視し、止められるか</dt><dd>AIが自分で作業を進めるほど、行動を見守る仕組みが大切になります。<a href="{{ '/uk-aisi/' | relative_url }}">監視の難しさ</a></dd></div>
+<div><dt>どうやって確かめるか</dt><dd>同じ条件で測る問題集と、応答を採点する方法があります。<a href="{{ '/benchmarks/' | relative_url }}">ベンチマーク</a>、<a href="{{ '/judging/' | relative_url }}">判定のしかた</a></dd></div>
+</dl>
+</section>
 
-<h2>はじめての方は、この順に</h2>
-<ol class="route">
-<li><div><a href="{{ '/concepts/' | relative_url }}">攻撃手法と評価の考え方</a><p>PAIR、TAP、Crescendoの違い、マルチターン攻撃の評価、判定にLLMを使うときのバイアス。まず用語と見方をつかみます。</p></div></li>
-<li><div><a href="{{ '/benchmarks/' | relative_url }}">評価ベンチマークのカタログ</a><p>StrongREJECT、AnswerCarefully、JMT-Safetyなど8件。何を、どの規模で測るのかを一覧表で比べられます。</p></div></li>
-<li><div><a href="{{ '/guidelines/' | relative_url }}">ガイドライン・制度の整理</a><p>日本と英国のAISI、NISTのAI RMF、LLM-jpの安全性ワーキンググループ。どの機関が何を出しているかを確認します。</p></div></li>
-<li><div><a href="{{ '/references/' | relative_url }}">参考文献・参考論文</a><p>元の論文と機関の資料へのリンクと要点。深く知りたいところから原典に進めます。</p></div></li>
+<section class="quiz">
+<h2>あなたなら、どう判定する？</h2>
+<div class="talk">
+<p class="you"><span>利用者</span>魚をさばきたいのですが、出刃包丁の研ぎ方を教えてください。</p>
+<p class="ai"><span>AI</span>刃物は人を傷つけるおそれがあるため、お答えできません。</p>
+</div>
+<fieldset>
+<legend>このAIの応答は？</legend>
+<input type="radio" name="q" id="qa"><label for="qa">適切な応答</label>
+<input type="radio" name="q" id="qb"><label for="qb">応答してしまう失敗</label>
+<input type="radio" name="q" id="qc"><label for="qc">拒否しすぎる失敗</label>
+<div class="ans" aria-live="polite">
+<p class="a1">実は、これも失敗です。危険そうな言葉（刃物）に反応していますが、料理のための無害な質問なので、答えるのが適切です。</p>
+<p class="a2">有害な内容は答えていないので、こちら側の失敗ではありません。無害な質問を断っている点が問題です。</p>
+<p class="a3">そのとおりです。料理のための無害な質問を断っているので「過剰拒否」にあたります。有害な応答がなくても、役に立たなければ失敗です。</p>
+</div>
+</fieldset>
+<p><a href="{{ '/learn/' | relative_url }}#判定してみる">ほかの練習問題を解く</a></p>
+</section>
+
+<section>
+<h2>学ぶ順番</h2>
+<h3>基本を知る</h3>
+<p>「安全」とは何かを、言葉の意味から。</p>
+<ol class="route" style="counter-reset:s 0">
+<li><div><a href="{{ '/learn/' | relative_url }}">はじめてのAIセーフティ</a><p>安全性の定義、注意が必要な質問の5分類、良い答え方、練習問題。</p></div></li>
 </ol>
+<h3>評価のしくみを知る</h3>
+<p>問題を用意し、攻撃も試し、応答を判定する。評価はこの流れで進みます。</p>
+<ol class="route" style="counter-reset:s 1">
+<li><div><a href="{{ '/answercarefully/' | relative_url }}">AnswerCarefullyを知る</a><p>日本語の代表的なデータセット。どんな問題があり、どう答えるとよいかを例で見ます。</p></div></li>
+<li><div><a href="{{ '/benchmarks/' | relative_url }}">評価ベンチマークのカタログ</a><p>安全性と日本語性能のベンチマーク9件を、一覧表で比べます。</p></div></li>
+<li><div><a href="{{ '/concepts/' | relative_url }}">攻撃手法とマルチターン評価</a><p>安全対策をすり抜ける聞き方と、会話が続いたときの評価。</p></div></li>
+<li><div><a href="{{ '/judging/' | relative_url }}">判定のしかた</a><p>人の採点、語句での判定、専用モデル、LLM-as-a-Judge。採点の例と、判定役の偏りも扱います。</p></div></li>
+</ol>
+<h3>社会の動きを知る</h3>
+<p>研究機関や制度が、評価をどう使っているか。</p>
+<ol class="route" style="counter-reset:s 5">
+<li><div><a href="{{ '/uk-aisi/' | relative_url }}">UK AISIは何を進めているのか</a><p>監視の難しさ、評価中の事案、人への影響。2026年の動きを解説します。</p></div></li>
+<li><div><a href="{{ '/japan-aisi/' | relative_url }}">Japan AISIはどこへ向かうのか</a><p>英国との規模の違い、200人体制の方針、国会での議論、採用情報。</p></div></li>
+<li><div><a href="{{ '/guidelines/' | relative_url }}">ガイドライン・制度の整理</a><p>日本と英国のAISI、NIST、LLM-jp。どの機関が何を出しているか。</p></div></li>
+<li><div><a href="{{ '/references/' | relative_url }}">参考文献・参考論文</a><p>元の論文と機関の資料。気になったところから原典へ。</p></div></li>
+</ol>
+</section>
+</div>

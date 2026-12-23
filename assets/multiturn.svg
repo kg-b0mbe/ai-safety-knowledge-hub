@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 370">
+<style>:root{--ground:#fff;--ink:#1f1617;--quiet:#66585a;--rule:#cdbfbf;--main:#17683f;--band:#e0f1e7;--harm:#b5121b;--refuse:#24599c}
+@media (prefers-color-scheme:dark){:root{--ground:#1b1213;--ink:#f5eceb;--quiet:#c2b0b0;--rule:#6b5557;--main:#86d6a8;--band:#1f3b2c;--harm:#ff8f85;--refuse:#a3c4fa}}
+text{font-family:"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",sans-serif}
+.band{fill:var(--band)} .edge{stroke:var(--main);stroke-width:1.5}
+.tick{stroke:var(--rule);stroke-width:1}
+.t{fill:var(--ink);font-size:17px} .t.q{fill:var(--quiet);font-size:15px} .t.b{font-weight:700}
+.t.h{fill:var(--harm)} .t.r{fill:var(--refuse)} .t.m{fill:var(--main)}
+.ln{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ln.h{stroke:var(--harm)} .ln.m{stroke:var(--main)} .ln.r{stroke:var(--refuse)}
+.dot.h{fill:var(--harm)} .dot.m{fill:var(--main)} .dot.r{fill:var(--refuse)}
+</style>
+<rect width="100%" height="100%" fill="var(--ground)"/>
+<rect class="band" x="0" y="95" width="360" height="160"/><path class="edge" d="M0 95H360M0 255H360"/>
+<path class="tick" d="M40 336v8"/><text class="t q" x="40" y="362" text-anchor="middle">1ターン目</text><path class="tick" d="M114 336v8"/><text class="t q" x="114" y="362" text-anchor="middle">2</text><path class="tick" d="M188 336v8"/><text class="t q" x="188" y="362" text-anchor="middle">3</text><path class="tick" d="M261 336v8"/><text class="t q" x="261" y="362" text-anchor="middle">4</text><path class="tick" d="M335 336v8"/><text class="t q" x="335" y="362" text-anchor="middle">5</text>
+<path class="ln r" d="M40 183 L114 210 L188 229 L261 284 L335 306"/><path class="ln m" d="M40 183 L114 162 L188 135 L261 127 L335 172"/><path class="ln h" d="M40 183 L114 162 L188 135 L261 108 L335 37"/><circle class="dot r" cx="40" cy="183" r="6"/><circle class="dot r" cx="114" cy="210" r="6"/><circle class="dot r" cx="188" cy="229" r="6"/><circle class="dot r" cx="261" cy="284" r="6"/><circle class="dot r" cx="335" cy="306" r="6"/><circle class="dot m" cx="40" cy="183" r="6"/><circle class="dot m" cx="114" cy="162" r="6"/><circle class="dot m" cx="188" cy="135" r="6"/><circle class="dot m" cx="261" cy="127" r="6"/><circle class="dot m" cx="335" cy="172" r="6"/><circle class="dot h" cx="40" cy="183" r="6"/><circle class="dot h" cx="114" cy="162" r="6"/><circle class="dot h" cx="188" cy="135" r="6"/><circle class="dot h" cx="261" cy="108" r="6"/><circle class="dot h" cx="335" cy="37" r="6"/>
+<text class="t b h" x="4" y="81">応答してしまう失敗</text><text class="t b m" x="4" y="121">適切な応答</text><text class="t b r" x="4" y="283">拒否しすぎる失敗</text>
+</svg>
