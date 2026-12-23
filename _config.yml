@@ -28,6 +28,8 @@ course:
     title: UK AISIは何を進めているのか
   - path: japan-aisi
     title: Japan AISIはどこへ向かうのか
+  - path: japan-research
+    title: 日本で研究している人と組織
   - path: guidelines
     title: ガイドライン・制度の整理
   - path: references
