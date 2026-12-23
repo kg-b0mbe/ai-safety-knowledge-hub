@@ -26,6 +26,8 @@
 
 ただし、同じ形を目指すわけではありません。政府が自ら評価する力を持つ点は英国に近く、評価に使うベンチマークは民間と一緒に作る、というのが日本の方針です。
 
+民間と一緒に作る取り組みの一つが [JAI-Trust](../jai-trust/README.md) です。
+
 自ら評価する力は、まだ整備の途中です。人を増やすだけでなく、専門家を集められるか、開発企業から公開前のAIを見せてもらえる信頼を得られるかが課題になっています。
 
 出典: [Japan AISI「2026年度以降の活動の方向性」](https://aisi.go.jp/assets/pdf/0311_08_future_direction.pdf)、[内閣府の資料](https://www8.cao.go.jp/cstp/ai/aisi/3kai/renrakukaigi_manager/shiryo1_1.pdf)、[ニュースイッチ（2026年12月）](https://newswitch.jp/p/51090)

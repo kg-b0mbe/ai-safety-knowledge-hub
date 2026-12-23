@@ -25,6 +25,8 @@ JMT-Safety では、評価した23モデルのすべてで、シングルター�
 
 詳しくは [SB Intuitions の解説記事](https://www.sbintuitions.co.jp/blog/entry/2026/07/29/100000) と [論文](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B8-18.pdf) を参照してください。
 
+今は、より広いテーマのベンチマークを組織の枠を越えて作る [JAI-Trust](../jai-trust/README.md) も進んでいます。
+
 ## 安全性評価
 
 ### StrongREJECT
