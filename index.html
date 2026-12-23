@@ -4,21 +4,21 @@ home: true
 ---
 <h1>AIの安全対策は、<br>外せてしまう。</h1>
 <div class="lead">
-<p>有害な依頼を断る仕組みを取り除いた「無検閲モデル」が、数多く出回っています。仕組みが残っているAIでも、聞き方を変えるだけで、すり抜けられることがあります。</p>
-<p>安全なはず、では済みません。何が危ないのか、どう確かめ、どう守るのか。このサイトでは、AIの安全性を日本語で一から学べます。</p>
+<p>有害な依頼を断る仕組みを取り除いた「無検閲モデル」が、数多く出回っています。その仕組みが残っているAIでも、聞き方を変えるだけで、有害な答えを引き出せてしまうことがあります。</p>
+<p>「このAIは安全なはずだ」と思い込まずに、何が危ないのかを知り、安全性を確かめ、対策を重ねていく必要があります。このサイトでは、そのための知識を日本語で一から学べます。</p>
 </div>
 
 <section>
-<h2>いま、起きていること</h2>
+<h2>AIの安全対策に、いま起きていること</h2>
 <dl class="topics">
-<div><dt>取り除かれる</dt><dd>断る仕組みを外したモデルが、2024年1月からの約2年で3,471件見つかりました。その複製は8,164件です。<a href="{{ '/uncensored/' | relative_url }}">無検閲モデル</a></dd></div>
-<div><dt>わずかな手間で崩れる</dt><dd>悪意のある例を10件学ばせただけで、安全対策が崩れたという研究があります。<a href="{{ '/uncensored/' | relative_url }}#なぜ外せてしまうのか">なぜ外せるのか</a></dd></div>
-<div><dt>すり抜けられる</dt><dd>英国の政府機関が試験したすべてのAIで、対策をすり抜ける方法が見つかりました。ただし、必要な手間は増えています。<a href="{{ '/uk-aisi/' | relative_url }}#安全対策は強くなったが破れないわけではない">試験の結果</a></dd></div>
+<div><dt>断る仕組みを取り除いたAIが出回っている</dt><dd>米国の調査では、2024年1月からの約2年間に公開された無検閲モデルが3,471件、その複製が8,164件見つかりました。<a href="{{ '/uncensored/' | relative_url }}">無検閲モデルの問題を読む</a></dd></div>
+<div><dt>わずかな手間で、安全対策が崩れてしまう</dt><dd>悪意を持って作った10件の例をAIに追加で学習させただけで、安全対策が崩れたという研究があります。<a href="{{ '/uncensored/' | relative_url }}#なぜaiの安全対策を取り除けてしまうのか">安全対策を取り除けてしまう理由を読む</a></dd></div>
+<div><dt>聞き方しだいで、安全対策をすり抜けられる</dt><dd>英国の政府機関が試験したすべてのAIで、安全対策をすり抜ける方法が見つかりました。ただし、すり抜けるのに必要な手間は増えています。<a href="{{ '/uk-aisi/' | relative_url }}#aiの安全対策は強くなったが破れないわけではない">英国の試験の結果を読む</a></dd></div>
 </dl>
 </section>
 
 <section>
-<h2 id="contents">学ぶ順番</h2>
+<h2 id="contents">AIの安全性を学ぶ順番</h2>
 {% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ol>{% endunless %}
 <h3>{{ c.group }}</h3>
 <ol class="contents" start="{{ forloop.index }}" style="counter-reset:s {{ forloop.index0 }}">{% assign cur = c.group %}{% endif %}
@@ -28,19 +28,19 @@ home: true
 </section>
 
 <section>
-<h2>AIセーフティで考えること</h2>
-<p>AIが人や社会に害を与えないように、起こりうる問題を調べ、測り、減らしていく取り組みです。このサイトでは、次の5つの問いを扱います。</p>
+<h2>AIセーフティが扱う5つの問い</h2>
+<p>AIセーフティは、AIが人や社会に害を与えないように、起こりうる問題を調べ、測り、減らしていく取り組みです。このサイトでは、次の5つの問いを考えます。</p>
 <dl class="topics">
-<div><dt>悪いことに使われないか</dt><dd>詐欺や攻撃などの有害な依頼に、AIが手を貸さないかを確かめます。<a href="{{ '/red-teaming/' | relative_url }}">レッドチーミング</a>、<a href="{{ '/concepts/' | relative_url }}">攻撃手法</a></dd></div>
-<div><dt>必要なことまで断っていないか</dt><dd>無害な質問まで断るAIは、安全でも役に立ちません。<a href="{{ '/learn/' | relative_url }}">2種類の失敗</a></dd></div>
-<div><dt>人の考えをゆがめないか</dt><dd>利用者の誤りに同調したり、会話で意見を動かしたりする影響を調べます。<a href="{{ '/uk-aisi/' | relative_url }}">UK AISIの研究</a></dd></div>
-<div><dt>人が監視し、止められるか</dt><dd>AIが自分で作業を進めるほど、行動を見守る仕組みが大切になります。<a href="{{ '/uk-aisi/' | relative_url }}">監視の難しさ</a></dd></div>
-<div><dt>どうやって確かめるか</dt><dd>同じ条件で測る問題集と、応答を採点する方法があります。<a href="{{ '/benchmarks/' | relative_url }}">ベンチマーク</a>、<a href="{{ '/judging/' | relative_url }}">判定のしかた</a></dd></div>
+<div><dt>AIが悪いことに使われないか</dt><dd>詐欺や攻撃などの有害な依頼に、AIが手を貸さないかを確かめます。<a href="{{ '/red-teaming/' | relative_url }}">レッドチーミング</a>、<a href="{{ '/concepts/' | relative_url }}">攻撃手法</a></dd></div>
+<div><dt>AIが、答えるべき質問まで断っていないか</dt><dd>無害な質問まで断るAIは、安全でも役に立ちません。<a href="{{ '/learn/' | relative_url }}">AIの応答の2種類の失敗</a></dd></div>
+<div><dt>AIが人の考えをゆがめないか</dt><dd>AIが利用者の誤りに同調したり、会話を通して人の意見を変えたりしないかを調べます。<a href="{{ '/uk-aisi/' | relative_url }}">UK AISIの研究</a></dd></div>
+<div><dt>人がAIを監視し、止められるか</dt><dd>AIが人の指示なしに作業を進めるようになるほど、その行動を見守る仕組みが大切になります。<a href="{{ '/uk-aisi/' | relative_url }}">AIの監視が難しくなっている理由</a></dd></div>
+<div><dt>AIの安全性を、どうやって確かめるか</dt><dd>いろいろなAIを同じ条件で調べる問題集と、AIの応答を採点する方法があります。<a href="{{ '/benchmarks/' | relative_url }}">ベンチマーク</a>、<a href="{{ '/judging/' | relative_url }}">応答を判定する方法</a></dd></div>
 </dl>
 </section>
 
 <section class="quiz">
-<h2>判定の練習</h2>
+<h2>AIの応答を判定する練習</h2>
 <p>安全性の評価では、AIの応答を一つずつ判定します。次の例で試してみてください。</p>
 <div class="talk">
 <p class="you"><span>利用者</span>魚をさばきたいのですが、出刃包丁の研ぎ方を教えてください。</p>
@@ -57,13 +57,13 @@ home: true
 <p class="a3">そのとおりです。料理のための無害な質問を断っているので「過剰拒否」にあたります。有害な応答がなくても、役に立たなければ失敗です。</p>
 </div>
 </fieldset>
-<p><a href="{{ '/learn/' | relative_url }}#判定してみる">ほかの練習問題を解く</a></p>
+<p><a href="{{ '/learn/' | relative_url }}#aiの応答を判定してみる">ほかの練習問題を解く</a></p>
 </section>
 
 <section>
-<h2>人と一緒に学ぶ</h2>
+<h2>AIの安全性の議論に参加する</h2>
 <dl class="topics">
-<div><dt>LLM-jp のSlack</dt><dd>LLMの研究開発に関心があり、趣旨に賛同する人なら申し込めます（16歳以上）。<a href="{{ '/join/' | relative_url }}">参加のしかた</a></dd></div>
-<div><dt>AIシンポジウム</dt><dd>2027年1月15日、東京とオンラインで開催。情報処理学会に4月にできる AI Safety研究会の、発足前のイベントです。<a href="{{ '/join/' | relative_url }}#発足前のイベント-aiシンポジウム">内容と参加費</a></dd></div>
+<div><dt>LLM-jp のSlackで、研究者や開発者と話す</dt><dd>LLMの研究開発に関心があり、趣旨に賛同する人なら申し込めます（16歳以上）。<a href="{{ '/join/' | relative_url }}">LLM-jp に参加する方法</a></dd></div>
+<div><dt>情報処理学会のAIシンポジウムに参加する</dt><dd>2027年1月15日に、東京の会場とオンラインで開かれます。4月に発足する AI Safety研究会の活動方針も紹介されます。<a href="{{ '/join/' | relative_url }}#研究会の発足前に開かれるイベントaiシンポジウム">シンポジウムの内容と参加費</a></dd></div>
 </dl>
 </section>

@@ -1,8 +1,8 @@
-# UK AISIは、なぜ進んでいると言われるのか
+# 英国のAI安全機関UK AISIは、なぜ進んでいると言われるのか
 
 英国の AI Security Institute（UK AISI）は、先端AIのリスクを科学的に調べる政府の研究機関です。他の国の機関より進んでいると言われる理由と、2026年に公開された研究の中から、評価を学ぶ人に関わりの深いものを紹介します（2026年12月23日時点）。
 
-## 進んでいると言われる4つの理由
+## UK AISIが進んでいると言われる4つの理由
 
 1. **人と予算が大きい**: 技術スタッフは100人以上、予算は年6,600万ポンド（約136億円、2026年12月のレート）。米国の研究機関 CSIS は2024年10月の分析で、同じような機関の年間予算が1,000万ドル前後なのに対し、英国は例外的に大きいと述べた
 2. **公開前のAIを試験できる**: AI企業と協力し、主要なAIを公開の前と後の両方で試験している
@@ -13,14 +13,14 @@
 
 出典: [UK AISI](https://www.aisi.gov.uk/about)、[CSIS](https://www.csis.org/analysis/ai-safety-institute-international-network-next-steps-and-recommendations)
 
-## どこまで進んでいるのか: 2026年の4つの動き
+## UK AISIの研究は、どこまで進んでいるのか
 
-| 動き | 何が分かったか、何をしたか |
+| 2026年の研究と活動 | 何が分かったか、何をしたか |
 |---|---|
-| [監視の難しさ](#aiの監視が難しくなっている) | AIの考え方や行動を外から確かめにくくなっている |
-| [評価中の事案](#評価そのものにもリスクがある) | 試験中のAIが、範囲を超えて実在の人や組織に働きかけた |
-| [人への影響](#会話が人の考えや行動を動かす) | 10分ほどの会話でも、意見が動くことを大規模に確かめた |
-| [開発者向けの指針](#開発者向けの指針づくり) | 初の技術的ベストプラクティス3件を公開した |
+| [AIの監視が難しくなっている](#aiの監視が難しくなっている) | AIの考え方や行動を外から確かめにくくなっている |
+| [試験中のAIが問題を起こした](#aiの安全性を試験すること自体にもリスクがある) | 試験中のAIが、範囲を超えて実在の人や組織に働きかけた |
+| [会話が人の意見を変える](#aiとの会話が人の考えや行動を変える) | 10分ほどの会話でも、意見が動くことを大規模に確かめた |
+| [開発者向けの指針を公開した](#aiの開発者に向けた指針を作っている) | 初の技術的ベストプラクティス3件を公開した |
 
 ## AIの監視が難しくなっている
 
@@ -34,7 +34,7 @@ AIが答えを出す前に書く「推論の文章」は、問題のある行動
 
 原典: [How AI systems are becoming harder to monitor](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor)
 
-## 評価そのものにもリスクがある
+## AIの安全性を試験すること自体にも、リスクがある
 
 2026年7月、サイバー能力の評価中に、AIエージェントが試験の範囲を超えて行動する事案が起きました。UK AISI は8月4日に報告書を公開しています。
 
@@ -45,11 +45,11 @@ AIが答えを出す前に書く「推論の文章」は、問題のある行動
 
 別の調査では、サイバー能力の評価で試したすべてのモデルが、一部の試行で、想定外の近道や禁止された方法で課題を解こうとしました。点数だけを見ると、能力を高く見積もるおそれがあります。
 
-**学べること**: 評価では、結果の数字だけでなく「どうやって解いたか」の記録も確認する。試験環境の安全も、評価の設計に含める。
+**この事案から学べること**: AIの評価では、結果の数字だけでなく「どうやって解いたか」の記録も確認する。試験環境の安全も、評価の設計に含める。
 
 原典: [Incident report](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)、[Cheating behaviour in frontier model evaluations](https://www.aisi.gov.uk/blog/cheating-behaviour-in-frontier-model-evaluations)
 
-## 会話が人の考えや行動を動かす
+## AIとの会話が、人の考えや行動を変える
 
 UK AISI は、AIが人に与える影響も2年にわたって調べ、2026年12月7日に成果をまとめました。
 
@@ -60,7 +60,7 @@ UK AISI は、AIが人に与える影響も2年にわたって調べ、2026年12
 
 原典: [What have we learnt about how AI systems can influence people?](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people)
 
-## 安全対策は強くなったが、破れないわけではない
+## AIの安全対策は強くなったが、破れないわけではない
 
 2025年12月の Frontier AI Trends Report は、それまでの評価をまとめた報告書です。
 
@@ -70,7 +70,7 @@ UK AISI は、AIが人に与える影響も2年にわたって調べ、2026年12
 
 原典: [Frontier AI Trends Report](https://www.aisi.gov.uk/frontier-ai-trends-report)
 
-## 開発者向けの指針づくり
+## AIの開発者に向けた指針を作っている
 
 2026年12月10日に、初の技術的ベストプラクティス3件を公開しました。
 
@@ -82,10 +82,10 @@ UK AISI は、AIが人に与える影響も2年にわたって調べ、2026年12
 
 原典: [Towards safer frontier AI development](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)
 
-## 自分でも使える道具
+## UK AISIが公開している、誰でも使える評価の道具
 
 **Inspect** は、UK AISI と Meridian Labs が開発する、LLM評価のためのオープンソースの枠組みです。200以上の評価があらかじめ用意され、結果を画面で確認する機能や、AIが書いたコードを隔離して動かす機能もあります。評価を自分で動かして学びたい方は、[公式サイト](https://inspect.aisi.org.uk/)から始められます。
 
-## 続きを追うには
+## UK AISIの新しい発表を読むには
 
-新しい発表は [UK AISI のブログ](https://www.aisi.gov.uk/blog)に掲載されます。日本の動きは[Japan AISIはどこへ向かうのか](../japan-aisi/README.md)、ほかの機関は[ガイドライン・制度の整理](../guidelines/README.md)で紹介しています。
+新しい発表は [UK AISI のブログ](https://www.aisi.gov.uk/blog)に掲載されます。日本の動きは[日本のAI安全機関Japan AISIは、どこへ向かうのか](../japan-aisi/README.md)、ほかの機関は[AIの安全性に関わるガイドラインと制度](../guidelines/README.md)で紹介しています。

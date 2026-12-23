@@ -1,8 +1,8 @@
-# Japan AISIはどこへ向かうのか
+# 日本のAI安全機関Japan AISIは、どこへ向かうのか
 
 日本にも、AIの安全性を扱う公的機関があります。2024年2月にできた AIセーフティ・インスティテュート（Japan AISI）です。英国の UK AISI と比べながら、今の体制とこれからの方針を紹介します（2026年12月23日時点）。
 
-## 英国とどのくらい違うか
+## Japan AISIと英国のUK AISIは、どのくらい違うか
 
 | | 日本（Japan AISI） | 英国（UK AISI） |
 |---|---|---|
@@ -32,7 +32,7 @@
 
 出典: [Japan AISI「2026年度以降の活動の方向性」](https://aisi.go.jp/assets/pdf/0311_08_future_direction.pdf)、[内閣府の資料](https://www8.cao.go.jp/cstp/ai/aisi/3kai/renrakukaigi_manager/shiryo1_1.pdf)、[ニュースイッチ（2026年12月）](https://newswitch.jp/p/51090)
 
-## 国会ではどう議論されたか
+## Japan AISIの強化は、国会でどう議論されたか
 
 2026年には、複数の党の議員が AISI の強化を取り上げています。確認できた主なやり取りを、日付順に並べます。
 
@@ -53,7 +53,7 @@
 
 出典: [予算委員会の会議録](https://kokkai.ndl.go.jp/simple/detail?minId=122105261X00420260303)、[総務委員会の質疑全文（チームみらい）](https://note.com/team_mirai_log/n/n47b3305aed68)、[内閣委員会の記録（そほど）](https://sohodo.jp/sessions/122104889X01320260520)。役職は当時のもの
 
-## 働いてみたい方へ
+## AIの安全性に関わる仕事をしたい方へ
 
 AIの安全性に、仕事として関わる道もあります。募集の内容は変わるので、応募の前に公式ページを確認してください（2026年12月23日確認）。
 
