@@ -32,6 +32,8 @@ course:
     title: "JAI-Trust: みんなで作る安全性ベンチマーク"
   - path: japan-research
     title: 日本で研究している人と組織
+  - path: join
+    title: 参加できる場所
   - path: guidelines
     title: ガイドライン・制度の整理
   - path: references

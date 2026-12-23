@@ -25,8 +25,9 @@ AIの安全性と出力評価について学ぶための知識を集約し、継
 7. [Japan AISIはどこへ向かうのか](japan-aisi/README.md): 英国との規模の違い、200人体制の方針、国会での議論、採用情報。
 8. [JAI-Trust: みんなで作る安全性ベンチマーク](jai-trust/README.md): 日本の大学、企業、公的機関が一緒に進めるプロジェクト。10のテーマと、途中の結果。
 9. [日本で研究している人と組織](japan-research/README.md): 大学、公的機関、企業の取り組みを、データ、攻撃と守り、公平性のテーマごとに。
-10. [ガイドライン・制度の整理](guidelines/README.md): 日本と英国のAISI、NIST、LLM-jp。どの機関が何を出しているか。
-11. [参考文献・参考論文](references/README.md): 元の論文と機関の資料。気になったところから原典へ。
+10. [参加できる場所](join/README.md): LLM-jp のSlackと勉強会、情報処理学会の新しい AI Safety研究会。
+11. [ガイドライン・制度の整理](guidelines/README.md): 日本と英国のAISI、NIST、LLM-jp。どの機関が何を出しているか。
+12. [参考文献・参考論文](references/README.md): 元の論文と機関の資料。気になったところから原典へ。
 
 ## ライセンス
 

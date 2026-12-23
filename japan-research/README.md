@@ -8,7 +8,7 @@ AIの安全性は、日本でも大学、公的機関、企業が研究してい
 
 ### LLM-jp 安全性ワーキンググループ
 
-国立情報学研究所（NII）を中心に、大学や企業の人が参加しています。AnswerCarefully などのデータを作り、公開してきました。関根聡さんがまとめ役です。
+国立情報学研究所（NII）を中心に、大学や企業の人が参加しています。AnswerCarefully などのデータを作り、公開してきました。関根聡さんがまとめ役です。LLM-jp への入り方は、[参加できる場所](../join/README.md)で紹介しています。
 
 ### JAI-Trust
 
@@ -76,5 +76,6 @@ AIの安全性は、日本でも大学、公的機関、企業が研究してい
 - **論文を読む**: 言語処理学会の年次大会は、発表論文を無料で公開している
 - **資料を見る**: [LLMの安全性シンポジウム2025](https://llmc.nii.ac.jp/events/20250723/) に、大学と企業の講演資料がある
 - **データを使う**: [AnswerCarefullyを知る](../answercarefully/README.md)と[ベンチマークのカタログ](../benchmarks/README.md)で紹介している
+- **参加する**: [参加できる場所](../join/README.md)に、LLM-jp のSlackと、情報処理学会の AI Safety研究会の案内がある
 
 載せたほうがよい研究や、所属の誤りに気づいた方は、[GitHubの提案](https://github.com/kg-b0mbe/ai-safety-knowledge-hub/issues)から教えてください。
