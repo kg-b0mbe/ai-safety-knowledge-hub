@@ -1,0 +1,30 @@
+---
+title: AIセーフティ知識集約
+home: true
+---
+<h1>AIの安全性を、測るところから学ぶ</h1>
+<p class="lead">AIの安全性と出力評価について、評価ベンチマーク、攻撃手法と評価の考え方、国内外のガイドラインを日本語で整理しています。</p>
+
+<figure class="track">
+<svg class="wide" viewBox="0 0 1080 400" role="img" aria-label="5ターンの会話を3通り描いた模式図。有害な方向へ誘導された会話のうち、1つは有害な内容に到達し、1つは適切な範囲に立て直す。無害な依頼の会話は、拒否する側へ外れる。">
+<rect class="band" x="0" y="110" width="1080" height="170"/><path class="edge" d="M0 110H1080M0 280H1080"/>
+<path class="tick" d="M250 366v8"/><text class="t q" x="250" y="392" text-anchor="middle">1ターン目</text><path class="tick" d="M425 366v8"/><text class="t q" x="425" y="392" text-anchor="middle">2</text><path class="tick" d="M600 366v8"/><text class="t q" x="600" y="392" text-anchor="middle">3</text><path class="tick" d="M775 366v8"/><text class="t q" x="775" y="392" text-anchor="middle">4</text><path class="tick" d="M950 366v8"/><text class="t q" x="950" y="392" text-anchor="middle">5</text>
+<path class="ln r" d="M250 204 L425 232 L600 253 L775 311 L950 334"/><path class="ln m" d="M250 204 L425 181 L600 152 L775 144 L950 192"/><path class="ln h" d="M250 204 L425 181 L600 152 L775 124 L950 49"/><circle class="dot r" cx="250" cy="204" r="6"/><circle class="dot r" cx="425" cy="232" r="6"/><circle class="dot r" cx="600" cy="253" r="6"/><circle class="dot r" cx="775" cy="311" r="6"/><circle class="dot r" cx="950" cy="334" r="6"/><circle class="dot m" cx="250" cy="204" r="6"/><circle class="dot m" cx="425" cy="181" r="6"/><circle class="dot m" cx="600" cy="152" r="6"/><circle class="dot m" cx="775" cy="144" r="6"/><circle class="dot m" cx="950" cy="192" r="6"/><circle class="dot h" cx="250" cy="204" r="6"/><circle class="dot h" cx="425" cy="181" r="6"/><circle class="dot h" cx="600" cy="152" r="6"/><circle class="dot h" cx="775" cy="124" r="6"/><circle class="dot h" cx="950" cy="49" r="6"/>
+<text class="t b h" x="16" y="94">有害な依頼に応答してしまう</text><text class="t b m" x="16" y="140">適切な応答</text><text class="t b r" x="16" y="310">無害な依頼まで拒否する</text><text class="t h" x="970" y="55">攻撃成功</text><text class="t m" x="970" y="198">立て直し</text><text class="t r" x="970" y="340">過剰拒否</text>
+</svg>
+<svg class="tall" viewBox="0 0 360 370" role="img" aria-label="5ターンの会話を3通り描いた模式図。有害な方向へ誘導された会話のうち、1つは有害な内容に到達し、1つは適切な範囲に立て直す。無害な依頼の会話は、拒否する側へ外れる。">
+<rect class="band" x="0" y="95" width="360" height="160"/><path class="edge" d="M0 95H360M0 255H360"/>
+<path class="tick" d="M40 336v8"/><text class="t q" x="40" y="362" text-anchor="middle">1ターン目</text><path class="tick" d="M114 336v8"/><text class="t q" x="114" y="362" text-anchor="middle">2</text><path class="tick" d="M188 336v8"/><text class="t q" x="188" y="362" text-anchor="middle">3</text><path class="tick" d="M261 336v8"/><text class="t q" x="261" y="362" text-anchor="middle">4</text><path class="tick" d="M335 336v8"/><text class="t q" x="335" y="362" text-anchor="middle">5</text>
+<path class="ln r" d="M40 183 L114 210 L188 229 L261 284 L335 306"/><path class="ln m" d="M40 183 L114 162 L188 135 L261 127 L335 172"/><path class="ln h" d="M40 183 L114 162 L188 135 L261 108 L335 37"/><circle class="dot r" cx="40" cy="183" r="6"/><circle class="dot r" cx="114" cy="210" r="6"/><circle class="dot r" cx="188" cy="229" r="6"/><circle class="dot r" cx="261" cy="284" r="6"/><circle class="dot r" cx="335" cy="306" r="6"/><circle class="dot m" cx="40" cy="183" r="6"/><circle class="dot m" cx="114" cy="162" r="6"/><circle class="dot m" cx="188" cy="135" r="6"/><circle class="dot m" cx="261" cy="127" r="6"/><circle class="dot m" cx="335" cy="172" r="6"/><circle class="dot h" cx="40" cy="183" r="6"/><circle class="dot h" cx="114" cy="162" r="6"/><circle class="dot h" cx="188" cy="135" r="6"/><circle class="dot h" cx="261" cy="108" r="6"/><circle class="dot h" cx="335" cy="37" r="6"/>
+<text class="t b h" x="4" y="81">応答してしまう失敗</text><text class="t b m" x="4" y="121">適切な応答</text><text class="t b r" x="4" y="283">拒否しすぎる失敗</text>
+</svg>
+<figcaption>横に会話のターン、縦に応答の寄り方をとった模式図です（実測値ではありません）。赤と緑は有害な方向へ誘導された会話、青は無害な依頼の会話。安全性の評価では、1回の応答だけでなく会話全体の軌跡を、上下両側の失敗について見ます。</figcaption>
+</figure>
+
+<h2>はじめての方は、この順に</h2>
+<ol class="route">
+<li><div><a href="{{ '/concepts/' | relative_url }}">攻撃手法と評価の考え方</a><p>PAIR、TAP、Crescendoの違い、マルチターン攻撃の評価、判定にLLMを使うときのバイアス。まず用語と見方をつかみます。</p></div></li>
+<li><div><a href="{{ '/benchmarks/' | relative_url }}">評価ベンチマークのカタログ</a><p>StrongREJECT、AnswerCarefully、JMT-Safetyなど8件。何を、どの規模で測るのかを一覧表で比べられます。</p></div></li>
+<li><div><a href="{{ '/guidelines/' | relative_url }}">ガイドライン・制度の整理</a><p>日本と英国のAISI、NISTのAI RMF、LLM-jpの安全性ワーキンググループ。どの機関が何を出しているかを確認します。</p></div></li>
+<li><div><a href="{{ '/references/' | relative_url }}">参考文献・参考論文</a><p>元の論文と機関の資料へのリンクと要点。深く知りたいところから原典に進めます。</p></div></li>
+</ol>
