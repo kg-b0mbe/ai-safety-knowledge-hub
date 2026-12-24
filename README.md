@@ -4,6 +4,10 @@
 
 サイト版: <https://kg-b0mbe.github.io/ai-safety-knowledge-hub/>
 
+## 国内外の新しい動き
+
+発表の一覧は [サイトのページ](https://kg-b0mbe.github.io/ai-safety-knowledge-hub/news/) で読めます。元のデータは [_data/news.yml](_data/news.yml) です。
+
 ## 目次
 
 ### AIの安全性の基本を知る
