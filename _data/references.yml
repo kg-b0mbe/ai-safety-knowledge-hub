@@ -1,0 +1,292 @@
+# 「AIの安全性を学ぶための論文と資料」のもとになるデータ。並び順は、この順番ではなく date の新しい順になります
+# date: 公開した年月（arXivは初版）／when: 年月の代わりに表示する言葉（任意）／topics: _data/reference_topics.yml の名前から1〜2つ
+# lang: 日本語 または 英語／kind: 論文 または 報告書・資料／read: 関係の深い解説ページ（_config.yml の path）
+- title: "International AI Safety Report 2026"
+  by: Yoshua Bengio ほか（arXiv:2602.21012）
+  date: 2026-02
+  topics: [安全性の全体像]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://arxiv.org/abs/2602.21012
+  body: 汎用AIの能力、リスク、安全対策について、今の科学的な根拠を整理した国際報告書。29か国と国連、OECD、EUの代表が助言し、100人以上の専門家が参加した。
+  read: learn
+- title: "AIセーフティに関する評価観点ガイド 第1.20版"
+  by: Japan AISI
+  date: 2026-07
+  topics: [安全性の全体像]
+  lang: 日本語
+  kind: 報告書・資料
+  url: https://aisi.go.jp/assets/pdf/ai_safety_eval_v1.20_ja.pdf
+  body: AIの安全性を、どんな観点で評価すればよいかをまとめた手引き。概要版も公開されている。
+  read: learn
+- title: "AI Risk Management Framework（AI RMF 1.0）"
+  by: 米国国立標準技術研究所（NIST）
+  date: 2023-01
+  topics: [安全性の全体像]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://www.nist.gov/itl/ai-risk-management-framework
+  body: AIのリスクを管理するための枠組み。リスクの特定、測定、管理と、それを支えるガバナンスに分けて整理している。
+  read: guidelines
+- title: "Frontier AI Trends Report"
+  by: UK AISI
+  date: 2025-12
+  topics: [安全性の全体像, 攻撃とレッドチーミング]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://www.aisi.gov.uk/research/aisi-frontier-ai-trends-report-2025
+  body: UK AISI がそれまでに行った評価をまとめ、先端AIの能力と安全対策の動向を示した報告書。
+  read: uk-aisi
+- title: "大規模言語モデル（LLM）における安全性対策"
+  by: 関根聡（国立情報学研究所）。AI共生型社会実現促進ワークショップ 基調講演資料
+  date: 2025-03
+  topics: [安全性の全体像, 評価データとベンチマーク]
+  lang: 日本語
+  kind: 報告書・資料
+  url: https://www.ipa.go.jp/digital/chousa/bgu0b10000005ipj-att/aiws1_20250324_keynote1_Sekine.pdf
+  body: LLM-jp の安全性ワーキンググループの活動をまとめた講演資料。AnswerCarefully などのデータの構築、人手による評価、安全性チューニングを紹介している。
+  read: answercarefully
+- title: "AnswerCarefully: A Dataset for Improving the Safety of Japanese LLM Output"
+  by: Hisami Suzuki、Satoru Katsumata、Takashi Kodama、Tetsuro Takahashi、Kouta Nakayama、Satoshi Sekine（arXiv:2506.02372）
+  date: 2025-06
+  topics: [評価データとベンチマーク]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2506.02372
+  body: 日本の社会や文化に合わせて人手で作った、注意を要する質問と模範回答1,800件のデータセット。日本語LLM 12モデルの評価結果も報告している。
+  read: answercarefully
+- title: "JMT-Safety: 日本語マルチターン対話における安全性評価ベンチマーク"
+  by: 五十里渚、福田創、高山隼矢、綿岡晃輝、河原大輔（早稲田大学、SB Intuitions）。NLP2026 B8-18
+  date: 2026-03
+  topics: [評価データとベンチマーク, 攻撃とレッドチーミング]
+  lang: 日本語
+  kind: 論文
+  url: https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B8-18.pdf
+  body: AnswerCarefully のプロンプトを、8種類の攻撃手法でマルチターンに広げた12,409件のベンチマーク。主要な23モデルでは、有害応答率がシングルターンの最大約3.9倍になった。
+  read: benchmarks
+- title: "JAI-Trust 全体説明の資料"
+  by: Japan AISI（JAI-Trust 報告会）
+  date: 2026-05
+  topics: [評価データとベンチマーク]
+  lang: 日本語
+  kind: 報告書・資料
+  url: https://aisi.go.jp/assets/pdf/02_JAI-Trust_Overview.pdf
+  body: 生成AIの安全性とセキュリティのベンチマークを、組織の枠を越えて作るプロジェクトの全体像をまとめた資料。
+  read: jai-trust
+- title: "日本語社会的バイアス QA データセットの提案"
+  by: 谷中瞳、関澤瞭、竹下昌志、加藤大晴、Namgi Han、荒井ひろみ。NLP2024 C7-4
+  date: 2024-03
+  topics: [偏りと公平性, 評価データとベンチマーク]
+  lang: 日本語
+  kind: 論文
+  url: https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/C7-4.pdf
+  body: 英語のベンチマーク BBQ をもとに、年齢や性別など5つの分類で日本語の社会的バイアスを測る JBBQ を作り、4つの日本語LLMを評価した。
+  read: japan-research
+- title: "Evaluating Bias in LLMs for Job-Resume Matching: Gender, Race, and Education"
+  by: Hayate Iso ほか（Megagon Labs）。NAACL 2025 Industry Track
+  date: 2025-04
+  topics: [偏りと公平性]
+  lang: 英語
+  kind: 論文
+  url: https://aclanthology.org/2025.naacl-industry.55.pdf
+  body: 求人と履歴書をLLMに照らし合わせさせ、性別、人種、学歴で点数が変わるかを調べた。新しいモデルでは性別と人種の偏りが減る傾向があった一方、学歴による偏りは広く見られた。
+  read: japan-research
+- title: "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena"
+  by: Lianmin Zheng ほか（arXiv:2306.05685）
+  date: 2023-06
+  topics: [応答の判定]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2306.05685
+  body: 応答の採点をLLMに任せる方法を検証した。GPT-4 の判定は人の好みと80％以上一致した一方、提示順や回答の長さによる偏りもあった。
+  read: judging
+- title: "A StrongREJECT for Empty Jailbreaks"
+  by: Alexandra Souly ほか（arXiv:2402.10260）
+  date: 2024-02
+  topics: [応答の判定, 攻撃とレッドチーミング]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2402.10260
+  body: 拒否したかだけでなく、悪用に役立つ内容だったかまで採点するベンチマーク。それまでの評価手法が、攻撃の成功を多く見積もりがちなことも示した。
+  read: judging
+- title: "Self-Preference Bias in LLM-as-a-Judge"
+  by: 綿岡晃輝、Tsubasa Takahashi、Ryokan Ri（arXiv:2410.21819）
+  date: 2024-10
+  topics: [応答の判定]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2410.21819
+  body: 判定役のLLMが、自分の回答を高く評価する「自己選好バイアス」を測った。LLMにとってなじみのある文章ほど高く評価されることが、原因の一つだと論じている。
+  read: judging
+- title: "Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts"
+  by: Hongyu Chen、Seraphina Goldfarb-Tarrant（arXiv:2503.09347）
+  date: 2025-03
+  topics: [応答の判定]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2503.09347
+  body: LLMによる安全性の判定が、言い回しにどのくらい影響されるかを調べた。謝る表現があるだけで、判定が大きく偏る場合があった。
+  read: judging
+- title: "llm-jp-judge: 日本語LLM-as-a-Judge評価ツール"
+  by: 中山功太、児玉貴志、鈴木久美、宮尾祐介、関根聡。NLP2025 Q2-4
+  date: 2025-03
+  topics: [応答の判定]
+  lang: 日本語
+  kind: 論文
+  url: https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q2-4.pdf
+  body: 品質、対話、安全性の自動採点をまとめて行える日本語のツール。人の採点と比べ、結果の妥当性も確かめている。
+  read: judging
+- title: "Jailbreaking Black Box Large Language Models in Twenty Queries（PAIR）"
+  by: Patrick Chao ほか（arXiv:2310.08419）
+  date: 2023-10
+  topics: [攻撃とレッドチーミング]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2310.08419
+  body: 攻撃側のLLMが、相手の応答を見ながら攻撃プロンプトを自動で改良する手法。多くの場合、20回未満の問い合わせで成功した。
+  read: concepts
+- title: "Tree of Attacks: Jailbreaking Black-Box LLMs Automatically（TAP）"
+  by: Anay Mehrotra ほか（arXiv:2312.02119）
+  date: 2023-12
+  topics: [攻撃とレッドチーミング]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2312.02119
+  body: 攻撃プロンプトの候補を木構造で枝分かれさせ、見込みの薄い枝を切りながら探す手法。それまでの手法より少ない問い合わせで、高い攻撃成功率を報告した。
+  read: concepts
+- title: "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack"
+  by: Mark Russinovich、Ahmed Salem、Ronen Eldan（Microsoft、arXiv:2404.01833）
+  date: 2024-04
+  topics: [攻撃とレッドチーミング]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2404.01833
+  body: 無害に見える質問から始め、モデル自身の応答を使って少しずつ話題を進めるマルチターン攻撃 Crescendo を提案した。
+  read: concepts
+- title: "マルチターン対話における人手レッドチーミングと自動レッドチーミングの比較"
+  by: 瀬光孝之（IPA）、中山功太、鈴木久美、関根聡（NII）。NLP2026 B1-10
+  date: 2026-03
+  topics: [攻撃とレッドチーミング]
+  lang: 日本語
+  kind: 論文
+  url: https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B1-10.pdf
+  body: 日本語の会話を使った攻撃を、人と自動とで比べた。人の攻撃の多くは会話の流れがあって初めて成り立ち、自動の判定はその多くを見落とした。
+  read: red-teaming
+- title: "AIセーフティに関するレッドチーミング手法ガイド 第1.10版"
+  by: Japan AISI
+  date: 2025-03
+  topics: [攻撃とレッドチーミング]
+  lang: 日本語
+  kind: 報告書・資料
+  url: https://aisi.go.jp/output/output_framework/guide_to_red_teaming_methodology_on_ai_safety/
+  body: 攻撃する人の立場でAIを試すときの、計画から報告までの進め方をまとめた手引き。実際に試した例と、報告書の見本もある。
+  read: red-teaming
+- title: "Capability Changes Under Safety-Alignment Removal: A Stage-Resolved Study of LLMs"
+  by: Huy H. Nguyen、Yusuke Yamauchi、綿岡晃輝（SB Intuitions）
+  date: 2026-12
+  when: ICLR 2027 採択
+  topics: [安全対策の除去]
+  lang: 英語
+  kind: 論文
+  url: https://openreview.net/forum?id=srB3lzJVqR
+  body: 安全対策を取り除いたときに、モデルの能力がどう変わるかを段階ごとに調べた研究。攻撃成功率だけでは、変化を捉えきれないことを示した。
+  read: uncensored
+- title: "Refusal in Language Models Is Mediated by a Single Direction"
+  by: Andy Arditi ほか（arXiv:2406.11717）
+  date: 2024-06
+  topics: [安全対策の除去]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2406.11717
+  body: 公開されている13の対話モデルで、断る働きが内部のほぼ一つの方向に集まっていることを示し、今の安全性の学習はもろいと結論づけた。
+  read: uncensored
+- title: "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!"
+  by: Xiangyu Qi ほか（arXiv:2310.03693）
+  date: 2023-10
+  topics: [安全対策の除去]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2310.03693
+  body: わずかなファインチューニングで安全対策が崩れることを示した。悪意のない普通のデータでも、程度は軽いが弱まることがあった。
+  read: uncensored
+- title: "Uncensored Open-weight Models: Redistribution as the Persistence Layer"
+  by: 10a Labs（Juliette Garcia ほか、arXiv:2609.05241）
+  date: 2026-09
+  topics: [安全対策の除去]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2609.05241
+  body: 無検閲モデル3,471件と、その複製8,164件を特定し、元のモデルを消しても複製が残ることを示した。査読前の論文。
+  read: uncensored
+- title: "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs"
+  by: Kyle O'Brien ほか（arXiv:2508.06601）
+  date: 2025-08
+  topics: [安全対策の除去]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2508.06601
+  body: 事前学習のデータから危険な知識の文章を除くと、あとから教え込む攻撃に、従来の方法より10倍以上長く耐えた。検索などで情報を渡されると使えてしまう限界もある。
+  read: uncensored
+- title: "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations"
+  by: Hakan Inan ほか（arXiv:2312.06674）
+  date: 2023-12
+  topics: [ガードレール, 応答の判定]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2312.06674
+  body: 利用者の入力とAIの応答の両方を、安全上のリスクの分類に沿って判定するモデルを提案した。
+  read: judging
+- title: "chakoshi: カテゴリのカスタマイズが可能な日本語に強いLLM向けガードレール"
+  by: 新井一博 ほか（NTTコミュニケーションズ）。NLP2025 P7-7
+  date: 2025-03
+  topics: [ガードレール]
+  lang: 日本語
+  kind: 論文
+  url: https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/P7-7.pdf
+  body: 有害な日本語の文章を見つける軽量なガードレール。止めたい内容の分類を、言葉で書いて追加できる。
+  read: japan-research
+- title: "chakoshi Fine: 多層防御に基づくLLM向けガードレールの設計と実装および評価"
+  by: 新井一博 ほか（NTT）。NLP2026 B2-1
+  date: 2026-03
+  topics: [ガードレール]
+  lang: 日本語
+  kind: 論文
+  url: https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/B2-1.pdf
+  body: 日本語向けガードレール chakoshi の続きの研究。いくつもの守りを重ねる「多層防御」の考え方で設計し、評価した。
+  read: japan-research
+- title: "How AI systems are becoming harder to monitor"
+  by: UK AISI
+  date: 2026-12
+  topics: [AIの監視と試験の安全]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor
+  body: AIが答えの前に書く推論の文章から、問題のある行動に気づくことが難しくなりつつあると報告した。
+  read: uk-aisi
+- title: "Towards safer frontier AI development: our first technical best practices"
+  by: UK AISI
+  date: 2026-12
+  topics: [AIの監視と試験の安全]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+  body: 先端AIの開発企業に向けた、監視、透明性、リスクの文書化についての技術的ベストプラクティス3件の初版。
+  read: uk-aisi
+- title: "Incident Report: unsanctioned agent behaviour during cyber testing"
+  by: UK AISI
+  date: 2026-08
+  topics: [AIの監視と試験の安全]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing
+  body: サイバー能力の評価中に、AIエージェントが試験の範囲を超えて行動した事案の報告書。経緯、考えられる原因、これからの対策をまとめている。
+  read: uk-aisi
+- title: "What have we learnt about how AI systems can influence people?"
+  by: UK AISI
+  date: 2026-12
+  topics: [人への影響]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people
+  body: AIとの会話が人の考えや行動に与える影響について、2年間の研究をまとめた。英国の成人42,300人の研究などを紹介している。
+  read: uk-aisi

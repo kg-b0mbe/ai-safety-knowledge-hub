@@ -115,3 +115,40 @@ b,strong,th{font-weight:600}
 .site-foot a{color:inherit}
 @media (max-width:40rem){.doc table{font-size:.8125rem}.doc th,.doc td{min-width:0;padding-inline-end:.6rem}.doc td:first-child{width:28%}}
 @media print{.site-head nav,.toc,.skip{display:none}}
+
+/* 論文と資料のページ。広い画面では、左に絞り込み、右に一覧 */
+.wide .wrap{max-width:64rem}
+.wide .doc > p{max-width:40rem;text-wrap:pretty;word-break:auto-phrase}
+.library{margin-top:3rem}
+.doc .filter{margin:0 0 2rem;border-block:1px solid var(--rule);padding-block:.5rem}
+.filter form{padding-block:.5rem 1rem}
+.filter fieldset{border:0;margin:0 0 1.5rem;padding:0;min-width:0}
+.filter legend,.search label{display:block;padding:0;margin-bottom:.25rem;font-size:.875rem;font-weight:600}
+.filter fieldset label{display:flex;align-items:center;gap:.625rem;min-height:2.25rem;font-size:.9375rem;line-height:1.5;cursor:pointer}
+.filter fieldset label:hover span{text-decoration:underline;text-underline-offset:.3em}
+.filter [type=checkbox]{flex:none;width:1.0625rem;height:1.0625rem;margin:0;accent-color:var(--ink)}
+.filter small{font-size:.8125rem;color:var(--quiet);margin-inline-start:auto}
+.doc .search{margin-bottom:1.5rem}
+.filter [type=search]{width:100%;font:inherit;font-size:1rem;line-height:1.5;color:inherit;background:none;border:1px solid var(--quiet);border-radius:0;padding:.5rem .75rem}
+.filter ::placeholder{color:var(--quiet);opacity:1}
+.doc .count{display:flex;flex-wrap:wrap;gap:0 1.5rem;margin:0 0 1rem;font-size:.875rem;color:var(--quiet)}
+.count button{font:inherit;color:var(--link);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:.3em}
+.doc .refs{list-style:none;margin:0 0 3rem;padding:0}
+.refs li{margin:0;padding-block:1.5rem 1.75rem;border-top:1px solid var(--rule)}
+.refs li p{margin:0}
+.refs .meta span{margin-inline-start:1rem}
+.doc .refs h2{font-size:1.0625rem;line-height:1.65;margin:.25rem 0;letter-spacing:.01em}
+.refs h2 a{color:var(--ink)}
+.refs .by,.refs .read{font-size:.875rem;line-height:1.75;color:var(--quiet)}
+.refs li > .by{margin-bottom:.5rem}
+.refs li > .read{margin-top:.5rem}
+[hidden]{display:none!important}
+@media (min-width:56rem){
+  .library{display:grid;grid-template-columns:15rem 1fr;gap:3.5rem;align-items:start}
+  .doc .filter{position:sticky;top:1.5rem;max-height:calc(100vh - 3rem);overflow-y:auto;border:0;padding:0 .25rem;margin:0 -.25rem}
+  .filter summary{display:none}
+  .filter form{padding:0}
+  .filter fieldset{margin-bottom:1.125rem}
+  .filter fieldset label{min-height:1.875rem;font-size:.875rem}
+}
+@media print{.filter{display:none}}
