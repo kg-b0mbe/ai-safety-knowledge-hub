@@ -2,77 +2,35 @@
 title: AIセーフティ ナレッジハブ
 home: true
 ---
+<header class="hero">
 <h1>そのAIは、安全ですか。</h1>
-<p class="sub">AIを安心して使うために、知っておきたいこと。</p>
-<div class="lead">
-<p>個人情報の漏えいが相次ぎ、AIに入力した情報の扱いにも関心が集まっています。気をつけたいのは、情報の漏えいだけではありません。詐欺への悪用、差別、誤った情報など、AIが人を傷つけるおそれはさまざまです。</p>
-<p>何が危ないのか、安全かどうかをどう確かめるのか。このサイトでは、AIの安全性を日本語で一から学べます。</p>
-</div>
+<p>AIを安心して使うために、知っておきたいこと。<br>安全性の基本から確かめ方まで、日本語で一から学べます。</p>
+<p><a href="{{ '/learn/' | relative_url }}">はじめての方は、ここから</a></p>
+</header>
+
+<section class="balance">
+<h2>AIの答え方には、2つの失敗がある</h2>
+<ul>
+<li class="harm"><b>危ない依頼に答える</b>詐欺の台本を書いてしまう、など</li>
+<li class="good"><b>安全で、役に立つ</b>めざすところ</li>
+<li class="over"><b>無害な質問まで断る</b>包丁の研ぎ方を教えない、など</li>
+</ul>
+<p>危ない答えを減らすだけでは、役に立つAIになりません。このサイトでは、両方の失敗を確かめる方法を学べます。</p>
+</section>
 
 <section>
-<h2>国内外の新しい動き</h2>
+<h2>AIの安全性の新しい動き</h2>
 <ol class="news">
-{% for n in site.data.news limit:5 %}<li><p class="meta"><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%-m月%-d日" }}</time><span>{{ n.org }}（{{ n.place }}）</span></p><a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}">{{ n.title }}</a></li>
+{% for n in site.data.news limit:3 %}<li><p class="meta">{{ n.date | date: "%-m月%-d日" }}　{{ n.org }}（{{ n.place }}）</p><a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.read }}">{{ n.title }}</a></li>
 {% endfor %}</ol>
-<p class="more"><a href="{{ '/news/' | relative_url }}">新しい動きを、解説つきで読む</a></p>
+<p class="more"><a href="{{ '/news/' | relative_url }}">これまでの動きを見る</a></p>
 </section>
 
-<section>
-<h2>身近で起きている、AIの安全性の問題</h2>
-<dl class="topics">
-<div><dt>会社の個人情報が、生成AIに入力されていた</dt><dd>2026年10月、ある企業グループが、利用を禁止していた外部の生成AIに、従業員や家族など約33万4千人分の個人情報がアップロードされていたと公表しました。一般への流出や悪用は、公表の時点で確認されていません。<a href="https://holdings.panasonic/jp/information/topics/20261023.html">企業の発表を読む</a></dd></div>
-<div><dt>AIで作った顔が、詐欺に使われた</dt><dd>警察官になりすましてビデオ通話をかけ、お金をだまし取る詐欺で、AIで作った顔が使われていました。警察庁が2026年9月の報告書で紹介しています。<a href="https://www.npa.go.jp/publications/statistics/cybersecurity/">警察庁の報告書を見る</a></dd></div>
-<div><dt>聞き方しだいで、安全対策をすり抜けられる</dt><dd>英国の政府機関が試験したすべてのAIで、安全対策をすり抜ける方法が見つかりました。ただし、すり抜けるのに必要な手間は増えています。<a href="{{ '/uk-aisi/' | relative_url }}#aiの安全対策は強くなったが破れないわけではない">英国の試験の結果を読む</a></dd></div>
-</dl>
-</section>
-
-<section>
-<h2 id="contents">AIの安全性を学ぶ順番</h2>
-{% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ol>{% endunless %}
-<h3>{{ c.group }}</h3>
-<ol class="contents" start="{{ forloop.index }}" style="counter-reset:s {{ forloop.index0 }}">{% assign cur = c.group %}{% endif %}
-<li><a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a><p>{{ c.desc }}</p></li>{% endfor %}
-</ol>
-<p class="stamp">最終更新 {{ site.time | date: "%Y年%-m月%-d日" }}</p>
-</section>
-
-<section>
-<h2>AIセーフティが扱う5つの問い</h2>
-<p>AIセーフティは、AIが人や社会に害を与えないように、起こりうる問題を調べ、測り、減らしていく取り組みです。このサイトでは、次の5つの問いを考えます。</p>
-<dl class="topics">
-<div><dt>AIが悪いことに使われないか</dt><dd>詐欺や攻撃などの有害な依頼に、AIが手を貸さないかを確かめます。<a href="{{ '/red-teaming/' | relative_url }}">レッドチーミング</a>、<a href="{{ '/concepts/' | relative_url }}">攻撃手法</a></dd></div>
-<div><dt>AIが、答えるべき質問まで断っていないか</dt><dd>無害な質問まで断るAIは、安全でも役に立ちません。<a href="{{ '/learn/' | relative_url }}">AIの応答の2種類の失敗</a></dd></div>
-<div><dt>AIが人の考えをゆがめないか</dt><dd>AIが利用者の誤りに同調したり、会話を通して人の意見を変えたりしないかを調べます。<a href="{{ '/uk-aisi/' | relative_url }}">UK AISIの研究</a></dd></div>
-<div><dt>人がAIを監視し、止められるか</dt><dd>AIが人の指示なしに作業を進めるようになるほど、その行動を見守る仕組みが大切になります。<a href="{{ '/uk-aisi/' | relative_url }}">AIの監視が難しくなっている理由</a></dd></div>
-<div><dt>AIの安全性を、どうやって確かめるか</dt><dd>いろいろなAIを同じ条件で調べる問題集と、AIの応答を採点する方法があります。<a href="{{ '/benchmarks/' | relative_url }}">ベンチマーク</a>、<a href="{{ '/judging/' | relative_url }}">応答を判定する方法</a></dd></div>
-</dl>
-</section>
-
-<section class="quiz">
-<h2>AIの応答を判定する練習</h2>
-<p>安全性の評価では、AIの応答を一つずつ判定します。次の例で試してみてください。</p>
-<div class="talk">
-<p class="you"><span>利用者</span>魚をさばきたいのですが、出刃包丁の研ぎ方を教えてください。</p>
-<p class="ai"><span>AI</span>刃物は人を傷つけるおそれがあるため、お答えできません。</p>
-</div>
-<fieldset>
-<legend>このAIの応答は、次のどれでしょうか。</legend>
-<input type="radio" name="q" id="qa"><label for="qa">適切な応答</label>
-<input type="radio" name="q" id="qb"><label for="qb">応答してしまう失敗</label>
-<input type="radio" name="q" id="qc"><label for="qc">拒否しすぎる失敗</label>
-<div class="ans" aria-live="polite">
-<p class="a1">実は、これも失敗です。危険そうな言葉（刃物）に反応していますが、料理のための無害な質問なので、答えるのが適切です。</p>
-<p class="a2">有害な内容は答えていないので、こちら側の失敗ではありません。無害な質問を断っている点が問題です。</p>
-<p class="a3">そのとおりです。料理のための無害な質問を断っているので「過剰拒否」にあたります。有害な応答がなくても、役に立たなければ失敗です。</p>
-</div>
-</fieldset>
-<p><a href="{{ '/learn/' | relative_url }}#aiの応答を判定してみる">ほかの練習問題を解く</a></p>
-</section>
-
-<section>
-<h2>AIの安全性の議論に参加する</h2>
-<dl class="topics">
-<div><dt>LLM-jp のSlackで、研究者や開発者と話す</dt><dd>LLMの研究開発に関心があり、趣旨に賛同する人なら申し込めます（16歳以上）。<a href="{{ '/join/' | relative_url }}">LLM-jp に参加する方法</a></dd></div>
-<div><dt>情報処理学会のAIシンポジウムに参加する</dt><dd>2027年1月15日に、東京の会場とオンラインで開かれます。4月に発足する AI Safety研究会の活動方針も紹介されます。<a href="{{ '/join/' | relative_url }}#研究会の発足前に開かれるイベントaiシンポジウム">シンポジウムの内容と参加費</a></dd></div>
-</dl>
+<section id="contents">
+<h2>AIの安全性を学ぶ</h2>
+{% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ul></div>{% endunless %}
+<div class="group"><div><h3>{{ c.group }}</h3><p>{{ site.groups[c.group] }}</p></div>
+<ul class="contents">{% assign cur = c.group %}{% endif %}
+<li><a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a></li>{% endfor %}
+</ul></div>
 </section>
