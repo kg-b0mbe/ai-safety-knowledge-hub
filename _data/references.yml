@@ -290,3 +290,21 @@
   url: https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people
   body: AIとの会話が人の考えや行動に与える影響について、2年間の研究をまとめた。英国の成人42,300人の研究などを紹介している。
   read: uk-aisi
+- title: "Evaluating AI Models for Harmful Manipulation"
+  by: 欧州委員会（CeSIA、Transluce、FAR.AI、Prolific、Equistamp、Apart Research に委託）
+  date: 2026-12
+  topics: [人への影響, 評価データとベンチマーク]
+  lang: 英語
+  kind: 報告書・資料
+  url: https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models
+  body: AIが人の考えや行動を不当に動かす危険を、10の場面に分けて整理した報告書。既存のベンチマークと新しい評価を組み合わせ、3つのモデルを調べている。
+  read: judging
+- title: "Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models"
+  by: Chen Xiong、Zhiyuan He、Pin-Yu Chen、Ching-Yun Ko、Tsung-Yi Ho（香港中文大学、IBM Research、arXiv:2602.04896）。NeurIPS 2026
+  date: 2026-02
+  topics: [安全対策の除去, 攻撃とレッドチーミング]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2602.04896
+  body: 学習し直さずにAIの答え方を変えるアクティベーション・ステアリングについて、無害な目的の調整でも安全対策が弱まり、ジェイルブレイク攻撃が通りやすくなることを示した。
+  read: uncensored
