@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="#fff" d="M0 0h32v32H0z"/><path fill="#9b1b1e" d="M0 0h32v5H0z"/><path fill="none" stroke="#1a1a1a" stroke-width="2.5" d="M5 13h22M5 20h22M5 27h13"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><!-- トップの図の「安全で、役に立つ」を表す点。両端の失敗の真ん中にある --><style>path{stroke:#1a1a1a}circle{fill:#1a1a1a}@media (prefers-color-scheme:dark){path{stroke:#ebebeb}circle{fill:#ebebeb}}</style><path stroke-width="2.5" d="M0 16h32"/><circle cx="16" cy="16" r="9"/></svg>
