@@ -1,0 +1,39 @@
+---
+title: AIの安全性を学ぶための論文と資料
+wide: true
+---
+<h1>AIの安全性を学ぶための論文と資料</h1>
+<p>このサイトで紹介した内容の、もとになった論文と資料です。テーマや言語で絞り込めます。</p>
+<div class="library">
+<details class="filter" id="filter" hidden open>
+<summary>絞り込む</summary>
+<form role="search" aria-label="論文と資料の絞り込み">
+<p class="search"><label for="q">言葉で探す</label><input type="search" id="q" name="q" placeholder="例: JMT-Safety" autocomplete="off"></p>
+<fieldset><legend>テーマ</legend>
+{% for t in site.data.reference_topics %}{% assign n = 0 %}{% for r in site.data.references %}{% if r.topics contains t %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}<label><input type="checkbox" name="topic" value="{{ t }}"><span>{{ t }}</span><small>{{ n }}</small></label>
+{% endfor %}</fieldset>
+<fieldset><legend>言語</legend>
+{% assign langs = "日本語,英語" | split: "," %}{% for t in langs %}{% assign m = site.data.references | where: "lang", t %}<label><input type="checkbox" name="lang" value="{{ t }}"><span>{{ t }}</span><small>{{ m.size }}</small></label>
+{% endfor %}</fieldset>
+<fieldset><legend>種類</legend>
+{% assign kinds = "論文,報告書・資料" | split: "," %}{% for t in kinds %}{% assign m = site.data.references | where: "kind", t %}<label><input type="checkbox" name="kind" value="{{ t }}"><span>{{ t }}</span><small>{{ m.size }}</small></label>
+{% endfor %}</fieldset>
+</form>
+</details>
+<div class="results">
+<p class="count"><span id="count" role="status">{{ site.data.references.size }}件</span><button type="button" id="clear" hidden>絞り込みをやめる</button></p>
+<ul class="refs" id="refs">
+{% assign refs = site.data.references | sort: "date" | reverse %}{% for r in refs %}{% assign c = site.course | where: "path", r.read | first %}{% assign d = r.date | split: "-" %}{% assign mo = d[1] | plus: 0 %}
+<li data-topic="{{ r.topics | join: '|' }}" data-lang="{{ r.lang }}" data-kind="{{ r.kind }}">
+<p class="meta">{% if r.when %}{{ r.when }}{% else %}{{ d[0] }}年{{ mo }}月{% endif %}<span>{{ r.topics | join: "、" }}</span></p>
+<h2><a href="{{ r.url }}"{% if r.lang == "英語" %} lang="en"{% endif %}>{{ r.title }}</a></h2>
+<p class="by">{{ r.by }}{% if r.lang == "英語" %}、英語{% endif %}</p>
+<p>{{ r.body }}</p>
+<p class="read">解説: <a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a></p>
+</li>
+{% endfor %}</ul>
+<p id="none" hidden>条件に合う論文や資料はありません。テーマを減らすか、別の言葉で探してください。</p>
+<p class="more">UK AISI の論文と報告書は、<a href="https://www.aisi.gov.uk/research">UK AISI の研究一覧（英語）</a>でまとめて探せます。</p>
+</div>
+</div>
+<script src="{{ '/assets/filter.js' | relative_url }}" defer></script>

@@ -9,9 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600&display=swap">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}?v=2" type="image/svg+xml">
 </head>
-<body{% if page.home %} class="top"{% endif %}>
+<body{% if page.home %} class="top"{% elsif page.wide %} class="wide"{% endif %}>
 <a class="skip" href="#main">本文へ移動</a>
 <header class="site-head wrap">
   <a class="site-name" href="{{ '/' | relative_url }}">AIセーフティ ナレッジハブ</a>
@@ -21,7 +21,7 @@
 <main id="main" class="home wrap">{{ content }}</main>
 {% else %}
 <main id="main" class="doc wrap">
-  <details class="toc" id="toc" hidden><summary>このページの内容</summary><ol></ol></details>
+  {% unless page.wide %}<details class="toc" id="toc" hidden><summary>このページの内容</summary><ol></ol></details>{% endunless %}
 {{ content }}
 {% for c in site.course %}{% assign p = '/' | append: c.path | append: '/' %}{% if page.url contains p %}{% assign n = forloop.index0 | plus: 1 %}{% unless forloop.last %}{% assign next = site.course[n] %}<p class="next">次に読む<a href="{{ next.path | prepend: '/' | append: '/' | relative_url }}">{{ next.title }}</a></p>{% endunless %}{% endif %}{% endfor %}
 </main>
