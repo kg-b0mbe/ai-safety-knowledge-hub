@@ -1,4 +1,4 @@
-// 見出しから「このページの内容」を作る（JavaScriptが無効でも本文は読める）
+// 見出しから「本章の構成」を作る（JavaScriptが無効でも本文は読める）
 (function () {
   var toc = document.getElementById('toc');
   var heads = document.querySelectorAll('.doc h2[id], .doc h3[id]');

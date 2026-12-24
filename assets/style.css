@@ -1,8 +1,8 @@
 /* 方針: 必要なものを、必要なところに、必要なだけ。
-   書体は1種類、幅は1列。区切りは線ではなく余白でつける。色はリンクだけに使う */
+   書体は、読む人の端末に入っている標準のゴシック体を使う（ウェブフォントは読み込まない）。幅は1列。区切りは線ではなく余白でつける。色はリンクだけに使う */
 :root{
   --ground:#fff; --ink:#1a1a1a; --quiet:#595959; --rule:#c9c9c9; --faint:#f3f3f3;  --link:#1c3f77;
-  --font:"IBM Plex Sans JP","Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",sans-serif;
+  --font:"Hiragino Sans","Hiragino Kaku Gothic ProN","BIZ UDPGothic","Meiryo","Noto Sans JP","Noto Sans CJK JP",sans-serif;
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){:root{
@@ -10,7 +10,7 @@
 }}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
-body{margin:0;background:var(--ground);color:var(--ink);font:400 1rem/2 var(--font);overflow-wrap:anywhere}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1rem/1.95 var(--font);overflow-wrap:anywhere}
 a{color:var(--link);text-underline-offset:.3em;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
 a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--link);outline-offset:4px}
@@ -73,6 +73,10 @@ b,strong,th{font-weight:600}
 .doc{padding-top:clamp(2rem,7vh,4.5rem)}
 .doc h1{font-size:clamp(1.5rem,1.25rem + 1.2vw,2rem);margin:0 0 1.75rem}
 .doc h2{font-size:1.3125rem;margin:4.5rem 0 1.25rem}
+/* 章の中の節に番号を付ける（引用しやすくするため） */
+.numbered{counter-reset:sec}
+.numbered > h2{counter-increment:sec}
+.numbered > h2::before{content:counter(sec) ".";margin-inline-end:.6em}
 .doc h3{font-size:1.0625rem;margin:2.5rem 0 .75rem}
 .doc p{margin:0 0 1.25rem}
 .doc ul,.doc ol{padding-inline-start:1.5rem;margin:0 0 1.25rem}
@@ -152,3 +156,7 @@ b,strong,th{font-weight:600}
   .filter fieldset label{min-height:1.875rem;font-size:.875rem}
 }
 @media print{.filter{display:none}}
+/* 「本章の構成」の番号。見出しの番号と合わせる */
+.numbered .toc > ol{counter-reset:toc}
+.numbered .toc > ol > li{counter-increment:toc}
+.numbered .toc > ol > li > a::before{content:counter(toc) ".";margin-inline-end:.5em}

@@ -1,4 +1,4 @@
-# 「AIの安全性を学ぶための論文と資料」のもとになるデータ。並び順は、この順番ではなく date の新しい順になります
+# 「AIの安全性に関する論文と資料」のもとになるデータ。並び順は、この順番ではなく date の新しい順になります
 # date: 公開した年月（arXivは初版）／when: 年月の代わりに表示する言葉（任意）／topics: _data/reference_topics.yml の名前から1〜2つ
 # lang: 日本語 または 英語／kind: 論文 または 報告書・資料／read: 関係の深い解説ページ（_config.yml の path）
 - title: "International AI Safety Report 2026"

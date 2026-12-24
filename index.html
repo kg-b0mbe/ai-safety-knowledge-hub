@@ -4,30 +4,30 @@ home: true
 ---
 <header class="hero">
 <h1>そのAIは、安全ですか。</h1>
-<p>AIを安心して使うために、知っておきたいこと。<br>安全性の基本から確かめ方まで、日本語で一から学べます。</p>
-<p><a href="{{ '/learn/' | relative_url }}">はじめての方へ</a></p>
+<p>AIを安心して使うために、知っておきたいこと。<br>安全性の基礎概念から評価の手法まで、日本語で体系的に整理しています。</p>
+<p><a href="{{ '/learn/' | relative_url }}">AIセーフティの基礎</a></p>
 </header>
 
 <section class="balance">
-<h2>AIの答え方には、2つの失敗がある</h2>
+<h2>AIの応答における2つの失敗</h2>
 <ul>
-<li class="harm"><b>危ない依頼に答える</b>例: 詐欺の台本を書く</li>
-<li class="good"><b>安全で、役に立つ</b>目指す答え方</li>
-<li class="over"><b>無害な質問まで断る</b>例: 包丁の研ぎ方を断る</li>
+<li class="harm"><b>有害な依頼に回答する</b>例: 詐欺の台本を作成する</li>
+<li class="good"><b>安全かつ有用</b>目標とする応答</li>
+<li class="over"><b>無害な依頼を拒否する</b>例: 包丁の研ぎ方を回答しない</li>
 </ul>
-<p>危ない答えを防ぎながら、必要な質問には答える。その両方を確かめるのが、AIの安全性評価です。</p>
+<p>有害な応答を防ぐことと、必要な質問に回答すること。AIの安全性評価では、その両方を確認します。</p>
 </section>
 
 <section>
-<h2>AIの安全性の新しい動き</h2>
+<h2>AIの安全性に関する国内外の動向</h2>
 <ol class="news">
 {% for n in site.data.news limit:3 %}<li><p class="meta">{{ n.date | date: "%-m月%-d日" }}　{{ n.org }}（{{ n.place }}）</p><a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.read }}">{{ n.title }}</a></li>
 {% endfor %}</ol>
-<p class="more"><a href="{{ '/news/' | relative_url }}">これまでの動きを見る</a></p>
+<p class="more"><a href="{{ '/news/' | relative_url }}">動向の一覧</a></p>
 </section>
 
 <section id="contents">
-<h2>AIの安全性を学ぶ</h2>
+<h2>目次</h2>
 {% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ul></div>{% endunless %}
 <div class="group"><div><h3>{{ c.group }}</h3><p>{{ site.groups[c.group] }}</p></div>
 <ul class="contents">{% assign cur = c.group %}{% endif %}

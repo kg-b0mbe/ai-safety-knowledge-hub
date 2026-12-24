@@ -5,31 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 {% seo %}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600&display=swap">
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=14">
 <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}?v=2" type="image/svg+xml">
 </head>
 <body{% if page.home %} class="top"{% elsif page.wide %} class="wide"{% endif %}>
 <a class="skip" href="#main">本文へ移動</a>
 <header class="site-head wrap">
   <a class="site-name" href="{{ '/' | relative_url }}">AIセーフティ ナレッジハブ</a>
-  <nav aria-label="サイト内"><a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>新しい動き</a><a href="{{ '/' | relative_url }}#contents">目次</a></nav>
+  <nav aria-label="サイト内"><a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>国内外の動向</a><a href="{{ '/' | relative_url }}#contents">目次</a></nav>
 </header>
 {% if page.home %}
 <main id="main" class="home wrap">{{ content }}</main>
 {% else %}
-<main id="main" class="doc wrap">
-  {% unless page.wide %}<details class="toc" id="toc" hidden><summary>このページの内容</summary><ol></ol></details>{% endunless %}
+<main id="main" class="doc wrap{% unless page.wide or page.url contains '/news/' %} numbered{% endunless %}">
+  {% unless page.wide %}<details class="toc" id="toc" hidden><summary>本章の構成</summary><ol></ol></details>{% endunless %}
 {{ content }}
-{% for c in site.course %}{% assign p = '/' | append: c.path | append: '/' %}{% if page.url contains p %}{% assign n = forloop.index0 | plus: 1 %}{% unless forloop.last %}{% assign next = site.course[n] %}<p class="next">次に読む<a href="{{ next.path | prepend: '/' | append: '/' | relative_url }}">{{ next.title }}</a></p>{% endunless %}{% endif %}{% endfor %}
+{% for c in site.course %}{% assign p = '/' | append: c.path | append: '/' %}{% if page.url contains p %}{% assign n = forloop.index0 | plus: 1 %}{% unless forloop.last %}{% assign next = site.course[n] %}<p class="next">次の章<a href="{{ next.path | prepend: '/' | append: '/' | relative_url }}">{{ next.title }}</a></p>{% endunless %}{% endif %}{% endfor %}
 </main>
 <script src="{{ '/assets/toc.js' | relative_url }}" defer></script>
 {% endif %}
 <footer class="site-foot wrap">
+  <p>本サイトは個人が作成、運営するものであり、公的機関の文書ではありません。</p>
   <p>最終更新 {{ site.time | date: "%Y年%-m月%-d日" }}</p>
-  <p><a href="https://github.com/{{ site.repository }}/issues">誤りや追加の提案を送る</a></p>
+  <p><a href="https://github.com/{{ site.repository }}/issues">誤りの指摘と追加の提案（GitHub）</a></p>
   <p>内容は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で利用できます</p>
 </footer>
 </body>
