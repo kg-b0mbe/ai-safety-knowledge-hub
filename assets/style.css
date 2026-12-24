@@ -26,10 +26,10 @@ b,strong,th{font-weight:600}
 .site-head nav{display:flex;gap:1.25rem}
 
 /* トップ */
-.hero{padding-block:clamp(4rem,15vh,9rem) clamp(4rem,14vh,8rem)}
+.hero{padding-block:clamp(3rem,11vh,6.5rem) clamp(3.5rem,10vh,6rem)}
 .hero h1{font-size:clamp(1.875rem,1.3rem + 2.6vw,2.75rem);margin:0 0 1.5rem}
 .hero p{margin:0 0 1.5rem;word-break:auto-phrase;text-wrap:pretty}
-.home section{margin-bottom:clamp(4.5rem,12vh,7rem)}
+.home section{margin-bottom:clamp(4rem,10vh,6rem)}
 .home h2{font-size:1.25rem;margin:0 0 1.75rem}
 .home h3{font-size:.875rem;font-weight:400;color:var(--quiet);margin:2.25rem 0 .5rem}
 .news,.contents{list-style:none;margin:0;padding:0}
@@ -39,6 +39,35 @@ b,strong,th{font-weight:600}
 .news a:hover,.contents a:hover{text-decoration:underline}
 .meta{margin:0;font-size:.875rem;line-height:1.75;color:var(--quiet)}
 .more{margin:0;font-size:.9375rem}
+
+/* 2つの失敗の図。線の両端が失敗、真ん中が目指すところ */
+.balance ul{list-style:none;margin:0 0 1.75rem;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 1rem;position:relative}
+.balance ul::before{content:"";position:absolute;inset:.4375rem 0 auto;border-top:1px solid var(--ink)}
+.balance li{position:relative;padding-top:1.75rem;font-size:.8125rem;line-height:1.7;color:var(--quiet);text-align:center;word-break:auto-phrase}
+.balance li::before{content:"";position:absolute;top:0;left:50%;translate:-50% 0;width:.9375rem;height:.9375rem;border-radius:50%;background:var(--ground);border:1px solid var(--ink)}
+.balance li:first-child{text-align:start}
+.balance li:first-child::before{left:0;translate:0 0}
+.balance li:last-child{text-align:end}
+.balance li:last-child::before{left:auto;right:0;translate:0 0}
+.balance .good::before{background:var(--ink)}
+.balance b{display:block;font-size:.9375rem;color:var(--ink);margin-bottom:.25rem}
+.balance p{margin:0}
+@media (max-width:40rem){
+  .balance ul{grid-template-columns:1fr;gap:1.5rem}
+  .balance ul::before{inset:.75rem auto 2.5rem .4375rem;border-top:0;border-left:1px solid var(--ink)}
+  .balance li,.balance li:last-child{text-align:start;padding:0 0 0 2.25rem}
+  .balance li::before,.balance li:last-child::before{top:.4rem;left:0;right:auto;translate:0 0}
+  .balance b{margin:0;font-size:1rem}
+}
+
+/* 目次。広い画面では、左に案内、右に題名 */
+.top .wrap{max-width:52rem}
+.group{border-top:1px solid var(--rule);padding-block:1.5rem 2rem}
+.home .group h3{margin:0;font-size:1rem;font-weight:600;color:var(--ink)}
+.group .contents{margin-top:-.3rem}
+.group p{margin:.25rem 0 1rem;font-size:.875rem;line-height:1.75;color:var(--quiet);word-break:auto-phrase}
+.news li{border-top:1px solid var(--rule);padding-top:1.25rem;margin-bottom:1.25rem}
+@media (min-width:48rem){.group{display:grid;grid-template-columns:15rem 1fr;gap:3rem}.group p{margin-bottom:0}.news li{display:grid;grid-template-columns:15rem 1fr;gap:3rem}}
 
 /* 本文 */
 .doc{padding-top:clamp(2rem,7vh,4.5rem)}

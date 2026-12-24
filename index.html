@@ -8,6 +8,16 @@ home: true
 <p><a href="{{ '/learn/' | relative_url }}">はじめての方は、ここから</a></p>
 </header>
 
+<section class="balance">
+<h2>AIの答え方には、2つの失敗がある</h2>
+<ul>
+<li class="harm"><b>危ない依頼に答える</b>詐欺の台本を書いてしまう、など</li>
+<li class="good"><b>安全で、役に立つ</b>めざすところ</li>
+<li class="over"><b>無害な質問まで断る</b>包丁の研ぎ方を教えない、など</li>
+</ul>
+<p>危ない答えを減らすだけでは、役に立つAIになりません。このサイトでは、両方の失敗を確かめる方法を学べます。</p>
+</section>
+
 <section>
 <h2>AIの安全性の新しい動き</h2>
 <ol class="news">
@@ -18,9 +28,9 @@ home: true
 
 <section id="contents">
 <h2>AIの安全性を学ぶ</h2>
-{% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ul>{% endunless %}
-<h3>{{ c.group }}</h3>
+{% assign cur = "" %}{% for c in site.course %}{% if c.group != cur %}{% unless forloop.first %}</ul></div>{% endunless %}
+<div class="group"><div><h3>{{ c.group }}</h3><p>{{ site.groups[c.group] }}</p></div>
 <ul class="contents">{% assign cur = c.group %}{% endif %}
 <li><a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a></li>{% endfor %}
-</ul>
+</ul></div>
 </section>
