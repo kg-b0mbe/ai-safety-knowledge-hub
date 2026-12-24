@@ -10,7 +10,15 @@ home: true
 </div>
 
 <section>
-<h2>AIの安全性をめぐって、いま起きていること</h2>
+<h2>国内外の新しい動き</h2>
+<ol class="news">
+{% for n in site.data.news limit:5 %}<li><p class="meta"><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%-m月%-d日" }}</time><span>{{ n.org }}（{{ n.place }}）</span></p><a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}">{{ n.title }}</a></li>
+{% endfor %}</ol>
+<p class="more"><a href="{{ '/news/' | relative_url }}">新しい動きを、解説つきで読む</a></p>
+</section>
+
+<section>
+<h2>身近で起きている、AIの安全性の問題</h2>
 <dl class="topics">
 <div><dt>会社の個人情報が、生成AIに入力されていた</dt><dd>2026年10月、ある企業グループが、利用を禁止していた外部の生成AIに、従業員や家族など約33万4千人分の個人情報がアップロードされていたと公表しました。一般への流出や悪用は、公表の時点で確認されていません。<a href="https://holdings.panasonic/jp/information/topics/20261023.html">企業の発表を読む</a></dd></div>
 <div><dt>AIで作った顔が、詐欺に使われた</dt><dd>警察官になりすましてビデオ通話をかけ、お金をだまし取る詐欺で、AIで作った顔が使われていました。警察庁が2026年9月の報告書で紹介しています。<a href="https://www.npa.go.jp/publications/statistics/cybersecurity/">警察庁の報告書を見る</a></dd></div>

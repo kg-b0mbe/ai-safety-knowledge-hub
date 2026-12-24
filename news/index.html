@@ -1,0 +1,14 @@
+---
+title: AIの安全性をめぐる、国内外の新しい動き
+---
+<h1>AIの安全性をめぐる、国内外の新しい動き</h1>
+<p>UK AISI をはじめとする公的機関、研究機関、企業の発表から、AIの安全性を学ぶ人に知ってほしいものを選んで紹介します。発表した機関のページを確かめて、日本語で短くまとめています。</p>
+{% for n in site.data.news %}{% assign c = site.course | where: "path", n.read | first %}
+<article class="item" id="{{ n.date | date: '%Y-%m-%d' }}">
+<p class="meta"><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%Y年%-m月%-d日" }}</time><span>{{ n.org }}（{{ n.place }}）</span></p>
+<h2>{{ n.title }}</h2>
+<p>{{ n.body }}</p>
+<p><strong>なぜ大事か</strong>: {{ n.why }}</p>
+<p class="links"><a href="{{ n.url }}">{{ n.org }}の発表を読む{% if n.place != "日本" %}（英語）{% endif %}</a><br>あわせて読む: <a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a></p>
+</article>
+{% endfor %}

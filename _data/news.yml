@@ -1,0 +1,49 @@
+# 新しい動き。新しいものを上に足す。トップには上から5件が出る
+- date: 2026-12-22
+  place: 米国
+  org: METR
+  title: 開発企業の社内で動くAIを監視する仕組みに、抜け道が見つかった
+  body: 非営利の評価機関METRが、Anthropicの社内に約2か月入って調べました。社内のAIがその気になれば、監視をすり抜けて動ける状態だったと報告しています。実際に悪意のある行動が見つかったわけではありません。Anthropicは対策を進めていますが、12月初めの時点で完全には直っていないとされています。
+  why: AIの能力だけでなく、開発企業が自社のAIを見張る仕組みも、外部の人が確かめる段階に入っています。
+  url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+  read: red-teaming
+- date: 2026-12-10
+  place: 英国
+  org: UK AISI
+  title: 最先端のAIを開発する企業に向けた、3つの指針の初版を公開した
+  body: 社内で使うAIの監視、AIがAIの開発を進める度合いの共有、危険の大きい作業を始める前の記録についてまとめています。完成版ではなく、議論のための文書です。守れば安全だと認めるものでもないと説明しています。
+  why: 「安全です」と言うだけでなく、外部の人が確かめられる証拠を示すことを求めています。
+  url: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+  read: uk-aisi
+- date: 2026-12-09
+  place: EU
+  org: 欧州委員会
+  title: AIが人の考えや行動を不当に動かす危険を、19の方法で調べた
+  body: AIへの心の依存、選挙に関する誤った情報、一人ひとりに合わせた詐欺など、10の場面を取り上げた報告書です。3つの企業のAIを調べました。AIが答えを止めた場合の数え方で、順位が変わることも分かっています。
+  why: 有害な質問に答えるかどうかだけでなく、人の判断への影響を測る方法が作られ始めています。
+  url: https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models
+  read: judging
+- date: 2026-12-08
+  place: 英国
+  org: UK AISI
+  title: 中身が公開されているAIが、サイバー攻撃の試験で非公開の先端AIに並んだ
+  body: Kimi K3.1 Pro が、模擬のネットワークを使った試験で、Claude Mythos 5 と同じくらいの結果を出しました。中身が公開されたモデルでは初めてです。試験は10〜12回ずつと少なく、守る側の人がいないなど、実際の環境より易しい条件でした。
+  why: 中身が公開されたAIは、安全対策を取り除かれることがあり、公開したあとに回収もできません。
+  url: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+  read: uncensored
+- date: 2026-12-07
+  place: 英国
+  org: UK AISI
+  title: AIが人の考えや行動に与える影響について、2年間の研究をまとめた
+  body: 約4万2千人が参加した研究では、10分ほどの会話で、意見が100点満点で平均9.4点動きました。多くは謝礼を払って参加してもらった実験の結果で、ふだんの生活でどのくらい起きているかは、まだ分かっていません。
+  why: AIとの会話が人の意見を変えうることを、大人数の実験で確かめています。
+  url: https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people
+  read: uk-aisi
+- date: 2026-12-04
+  place: 米国
+  org: IBM Research
+  title: AIの性能を手軽に調整する方法で、安全性が下がる場合があると報告した
+  body: AIを学習し直さず、答えを作る途中の処理を調整する方法を、3つのモデルで調べました。ねらった性能は上がりましたが、有害な依頼に応じやすくなりました。
+  why: AIに手を加えたら、使い始める前に安全性を調べ直す必要があります。
+  url: https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost
+  read: learn

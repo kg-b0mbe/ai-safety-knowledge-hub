@@ -24,6 +24,9 @@ b,strong,th{font-weight:600}
 .site-head{border-bottom:1px solid var(--ink)}
 .site-head .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;padding-block:.75rem}
 .site-name{font-weight:600;font-size:1.0625rem;color:var(--ink);text-decoration:none}
+.head-link{margin-left:auto;margin-right:1.25rem;font-size:.9375rem;color:var(--ink)}
+.head-link:last-child{margin-right:0}
+.head-link[aria-current]{font-weight:600;color:var(--mark)}
 .menu summary{cursor:pointer;font-size:.9375rem}
 .menu[open]{flex-basis:100%;order:2}
 .menu nav{padding-top:.5rem}
@@ -46,13 +49,13 @@ b,strong,th{font-weight:600}
 }
 
 /* 表紙 */
-.home{max-width:66rem;padding-top:clamp(3rem,9vw,7rem)}
-.home h1{font-size:clamp(2.125rem,1.2rem + 4.2vw,4.25rem);line-height:1.3;margin:0 0 .75rem}
+.home{max-width:66rem;padding-top:clamp(2rem,5vw,4rem)}
+.home h1{font-size:clamp(2rem,1.4rem + 2.8vw,3.25rem);line-height:1.3;margin:0 0 .75rem}
 .home .sub{font-size:clamp(1.125rem,1rem + .9vw,1.625rem);font-weight:600;line-height:1.6;margin:0 0 clamp(1.5rem,4vw,2.5rem);word-break:auto-phrase}
 .home .lead{max-width:41rem;font-size:clamp(1rem,.95rem + .3vw,1.125rem)}
 .home .lead p{margin:0 0 1rem}
 .stamp{margin:1.5rem 0 0;font-size:.875rem;color:var(--quiet)}
-.home section{margin-top:clamp(3.5rem,8vw,6rem)}
+.home section{margin-top:clamp(2.75rem,6vw,4.5rem)}
 @media (min-width:60rem){.home section{display:grid;grid-template-columns:15rem minmax(0,1fr);column-gap:4rem;border-top:1px solid var(--ink);padding-top:1.5rem}.home section > *{grid-column:2}.home section > h2{grid-column:1;grid-row:1/span 30;border:0;padding:0;margin:0;font-size:1.25rem}.home section > :nth-child(2){margin-top:0}}
 .home h2{font-size:1.5rem;margin:0 0 1rem;padding-bottom:.5rem;border-bottom:1px solid var(--ink)}
 .home h3{font:600 1rem/1.6 var(--font);margin:2rem 0 .25rem}
@@ -62,6 +65,17 @@ b,strong,th{font-weight:600}
 .contents a,.next a{word-break:auto-phrase}
 .contents a{font-weight:600;font-size:1.0625rem;line-height:1.6}
 .contents p{margin:.125rem 0 0;font-size:.875rem;line-height:1.7;color:var(--quiet)}
+/* 新しい動き */
+.news{list-style:none;margin:0;padding:0}
+.news li{padding:.75rem 0;border-bottom:1px solid var(--rule)}
+.news li:first-child{padding-top:0}
+.news a{font-weight:600;font-size:1.0625rem;line-height:1.6;word-break:auto-phrase}
+.meta{margin:0;font-size:.875rem;line-height:1.7;color:var(--quiet);display:flex;flex-wrap:wrap;gap:0 1rem}
+.more{margin:1rem 0 0}
+@media (min-width:48rem){.news li{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem}.news .meta{display:block}.news time{display:block}}
+.item{border-top:1px solid var(--rule);padding-top:1.25rem;margin-top:2.25rem;scroll-margin-top:1rem}
+.doc .item h2{margin:.25rem 0 .75rem;padding:0;border:0;font-size:1.25rem}
+.doc .item .meta{margin:0}
 .topics{margin:0}
 .topics div{padding:.875rem 0;border-bottom:1px solid var(--rule)}
 .topics dt{font-weight:600}
@@ -120,3 +134,4 @@ b,strong,th{font-weight:600}
 .site-foot p{margin:.25rem 0}
 @media (max-width:40rem){.doc table{font-size:.8125rem}.doc th,.doc td{min-width:0;padding-inline-end:.6rem}.doc td:first-child{width:28%}}
 @media print{.side,.menu,.toc,.skip{display:none}.page{display:block}}
+@media (max-width:30rem){.site-head .wrap{gap:0 .75rem}.site-name{font-size:.9375rem}.head-link{margin-right:0;font-size:.8125rem}.menu summary{font-size:.8125rem}}
