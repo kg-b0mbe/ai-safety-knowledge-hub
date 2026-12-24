@@ -48,6 +48,10 @@ course:
     title: "AIの応答の安全性を判定する方法"
     group: 安全性の評価と攻撃への対策
     desc: "人手、語句、専用モデル、LLMによる判定方法を比較し、採点基準と、LLMによる採点の限界を示す。"
+  - path: report-2026
+    title: "AI Safety Annual Report 2026"
+    group: 国内外の取り組み
+    desc: "2026年の世界のAIセーフティの動向を、国際協調、制度、技術、企業、展望に分けて整理した報告書（PDF、32ページ）を示す。"
   - path: uk-aisi
     title: "英国のUK AISIの先進性とその背景"
     group: 国内外の取り組み
