@@ -1,4 +1,4 @@
-# 英国のAI安全機関UK AISIは、なぜ進んでいると言われるのか
+# 英国のUK AISIが、進んでいると言われる理由
 
 英国の AI Security Institute（UK AISI）は、先端AIのリスクを科学的に調べる政府の研究機関です。他の国の機関より進んでいると言われる理由と、2026年に公開された研究の中から、評価を学ぶ人に関わりの深いものを紹介します（2026年12月23日時点）。
 
@@ -88,4 +88,4 @@ UK AISI は、AIが人に与える影響も2年にわたって調べ、2026年12
 
 ## UK AISIの新しい発表を読むには
 
-新しい発表は [UK AISI のブログ](https://www.aisi.gov.uk/blog)に掲載されます。日本の動きは[日本のAI安全機関Japan AISIは、どこへ向かうのか](../japan-aisi/README.md)、ほかの機関は[AIの安全性に関わるガイドラインと制度](../guidelines/README.md)で紹介しています。
+新しい発表は [UK AISI のブログ](https://www.aisi.gov.uk/blog)に掲載されます。日本の動きは[日本のJapan AISIが、これから目指すもの](../japan-aisi/README.md)、ほかの機関は[AIの安全性に関わるガイドラインと制度](../guidelines/README.md)で紹介しています。
