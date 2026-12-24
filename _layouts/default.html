@@ -13,27 +13,24 @@
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-<header class="site-head"><div class="wrap">
+<header class="site-head wrap">
   <a class="site-name" href="{{ '/' | relative_url }}">AIセーフティ ナレッジハブ</a>
-  <a class="head-link" href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>新しい動き</a>
-  {% if page.home %}{% else %}<details class="menu"><summary>章の一覧</summary><nav aria-label="章の一覧">{% include chapters.html %}</nav></details>{% endif %}
-</div></header>
+  <nav aria-label="サイト内"><a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} aria-current="page"{% endif %}>新しい動き</a><a href="{{ '/' | relative_url }}#contents">目次</a></nav>
+</header>
 {% if page.home %}
 <main id="main" class="home wrap">{{ content }}</main>
 {% else %}
-<div class="page wrap">
-  <nav class="side" aria-label="章の一覧">{% include chapters.html %}</nav>
-  <main id="main" class="doc">
+<main id="main" class="doc wrap">
   <details class="toc" id="toc" hidden><summary>このページの内容</summary><ol></ol></details>
 {{ content }}
 {% for c in site.course %}{% assign p = '/' | append: c.path | append: '/' %}{% if page.url contains p %}{% assign n = forloop.index0 | plus: 1 %}{% unless forloop.last %}{% assign next = site.course[n] %}<p class="next">次に読む<a href="{{ next.path | prepend: '/' | append: '/' | relative_url }}">{{ next.title }}</a></p>{% endunless %}{% endif %}{% endfor %}
 </main>
-</div>
 <script src="{{ '/assets/toc.js' | relative_url }}" defer></script>
 {% endif %}
-<footer class="site-foot"><div class="wrap">
-  <p>このサイトの内容は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で利用できます。</p>
-  <p><a href="https://github.com/{{ site.repository }}">GitHubで見る</a>　<a href="https://github.com/{{ site.repository }}/issues">誤りや追加の提案を送る</a></p>
-</div></footer>
+<footer class="site-foot wrap">
+  <p>最終更新 {{ site.time | date: "%Y年%-m月%-d日" }}</p>
+  <p><a href="https://github.com/{{ site.repository }}/issues">誤りや追加の提案を送る</a></p>
+  <p>内容は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で利用できます</p>
+</footer>
 </body>
 </html>
