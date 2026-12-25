@@ -4,6 +4,15 @@
 
 **[報告書を開く（PDF）](https://kg-b0mbe.github.io/ai-safety-knowledge-hub/report-2026/ai-safety-annual-report-2026.pdf)**
 
+<div class="pages">
+<a href="ai-safety-annual-report-2026.pdf#page=1"><img src="page-01.webp" width="1280" height="720" alt="報告書の1ページ: 表紙"></a>
+<a href="ai-safety-annual-report-2026.pdf#page=4"><img src="page-04.webp" width="1280" height="720" alt="報告書の4ページ: 数値で見る2026年"></a>
+<a href="ai-safety-annual-report-2026.pdf#page=5"><img src="page-05.webp" width="1280" height="720" alt="報告書の5ページ: 2026年の主な出来事"></a>
+<a href="ai-safety-annual-report-2026.pdf#page=11"><img src="page-11.webp" width="1280" height="720" alt="報告書の11ページ: 各国・地域の制度の比較"></a>
+</div>
+
+<p class="meta">報告書の一部（全32ページのうち4ページ）。横に送ると、続きを表示する。</p>
+
 ## 要旨
 
 2026年は、AIの安全性に関する取り組みが、自主的な約束から、法の執行と政府による評価へと移り始めた。
