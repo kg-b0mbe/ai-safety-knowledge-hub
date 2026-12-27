@@ -1,0 +1,28 @@
+# 「国内外の動向」のページの末尾に出す、主な機関の説明。nameは news.yml の org と同じ書き方にすると、動向の機関名からリンクされる
+- id: org-uk-aisi
+  name: UK AISI
+  place: 英国
+  body: 英国政府の研究機関（AI Security Institute）。先端AIのリスクを評価し、主要なモデルを公開の前後に試験する。
+  url: https://www.aisi.gov.uk/
+  read: uk-aisi
+- id: org-japan-aisi
+  name: Japan AISI
+  place: 日本
+  body: 日本の公的機関（AIセーフティ・インスティテュート）。事務局は情報処理推進機構（IPA）に置かれ、安全性の評価手法と基準を検討する。
+  url: https://aisi.go.jp/
+  read: japan-aisi
+- id: org-caissi
+  name: CAISSI
+  place: 米国
+  body: 米国商務省の国立標準技術研究所（NIST）に置かれた機関。企業との自主的な合意に基づき、先端AIの能力と安全保障上のリスクを評価する。2026年秋に CAISI から改称した。
+  url: https://www.nist.gov/caissi
+- id: org-ec
+  name: 欧州委員会
+  place: EU
+  body: EUの行政機関。内部に置かれた AI Office が AI法の実施を担い、汎用AIの評価、情報の請求、制裁の権限を持つ。
+  url: https://digital-strategy.ec.europa.eu/en/policies/ai-office
+- id: org-metr
+  name: METR
+  place: 米国
+  body: 民間の非営利団体（Model Evaluation and Threat Research、読みはミーター）。開発企業が先端のAIエージェントを制御できなくなるおそれを評価する。AI企業から資金は受けていないが、評価に用いるAIの利用枠の提供を受けている。
+  url: https://metr.org/about

@@ -120,6 +120,11 @@ b,strong,th{font-weight:600}
 .doc .item h2{margin:.25rem 0 1rem}
 .doc .item .meta{margin:0}
 .item .meta span{margin-inline-start:1rem}
+.item .meta span a{color:inherit}
+.orgs{margin-top:6rem}
+.orgs dl{margin:0}
+.orgs dt{font-weight:600;border-top:1px solid var(--rule);padding-top:1.25rem;scroll-margin-top:1.5rem}
+.orgs dd{margin:.25rem 0 1.5rem;font-size:.9375rem;line-height:1.85}
 
 .site-foot{padding-block:7rem 3rem;font-size:.8125rem;color:var(--quiet)}
 .site-foot p{margin:0}
