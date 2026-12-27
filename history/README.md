@@ -23,6 +23,7 @@
 「アラインメント」は、AIの振る舞いを人の意図や価値観に合わせることをいう。
 
 - **1960年 [Some Moral and Technical Consequences of Automation](https://doi.org/10.1126/science.131.3410.1355)**（Wiener）: 機械に与える目的が、人が本当に望む目的と一致しているかを確かめる必要があると論じた
+- **2012年 [The Superintelligent Will](https://nickbostrom.com/superintelligentwill.pdf)**（Bostrom）: 知能の高さと目的の内容は別の問題であり、目的が異なっても、高度なAIは共通の中間目標を追求しやすいと論じた。哲学的な議論であり、実験による検証ではない
 - **2016年 [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565)**（Amodei ほか）: 意図しない有害な動作を「事故」と捉え、研究すべき5つの課題に整理した
 - **2017年 [Deep Reinforcement Learning from Human Preferences](https://arxiv.org/abs/1706.03741)**（Christiano ほか）: 人の好みの比較からAIに目的を学習させた。人のフィードバックによる強化学習（RLHF）の基礎である
 - **2018年 [Gender Shades](https://proceedings.mlr.press/v81/buolamwini18a.html)**（Buolamwini、Gebru）: 市販の顔分析3製品で、性別の誤判定率が、肌の色が明るい男性では最大0.8％、肌の色が濃い女性では最大34.7％であることを示した
@@ -40,6 +41,7 @@
 ## 議論を導いてきた研究者
 
 - **Norbert Wiener 氏**: 制御と通信の理論「サイバネティックス」の提唱者。1960年の論文で、学習する機械が、設計者の予想しない方法で目的を追求する危険を指摘した
+- **Nick Bostrom 氏**: 哲学者。2005年にオックスフォード大学で、人類の存続に関わるリスクを研究する[人類未来研究所](https://www.futureofhumanityinstitute.org/)を設立した（2024年に閉鎖）。2014年の著書『Superintelligence』で、人の能力を大きく上回るAIのリスクを論じ、議論を研究者以外にも広げた
 - **Stuart Russell 氏**: カリフォルニア大学バークレー校の教授で、AIの標準的な教科書の共著者。2016年に、人の価値観に沿うAIを研究するセンター（[CHAI](https://news.berkeley.edu/2016/08/29/center-for-human-compatible-artificial-intelligence/)）を設立した
 - **Joy Buolamwini 氏、Timnit Gebru 氏**: 顔分析の精度が性別と肌の色によって異なることを実証し、公平性の評価の必要性を示した
 - **Paul Christiano 氏**: 人の好みからAIに学習させる手法の論文の筆頭著者。安全性の課題を整理した2016年の論文にも加わった

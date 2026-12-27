@@ -416,3 +416,13 @@
   url: https://arxiv.org/abs/2502.17424
   body: "安全でないコードを書く学習だけで、無関係な質問にも有害な応答をするようになる現象を示した。"
   read: history
+- title: "The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents"
+  by: "Nick Bostrom。Minds and Machines"
+  date: "2012-05"
+  topics: ["安全性の全体像", "アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://nickbostrom.com/superintelligentwill.pdf
+  body: "知能の高さと目的の内容は別の問題であり、目的が異なっても、高度なAIは共通の中間目標を追求しやすいと論じた哲学の論文。"
+  read: history
+  when: 2012年
