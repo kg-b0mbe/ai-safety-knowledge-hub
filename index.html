@@ -3,10 +3,21 @@ title: AIセーフティ ナレッジハブ
 home: true
 ---
 <header class="hero">
-<h1>そのAIは、安全ですか。</h1>
-<p>AIを安心して使うために、知っておきたいこと。<br>安全性の基礎概念から評価の手法まで、日本語で体系的に整理しています。</p>
-<p><a href="{{ '/learn/' | relative_url }}">AIセーフティの基礎</a></p>
+<h1><span>AIの安全性に関する</span><span>評価手法、制度、</span><span>国内外の動向</span></h1>
+<p>公開された論文と、国内外の公的機関などの資料に基づいて、日本語で体系的に整理しています。国内外の動向は毎週、解説は毎月確認し、必要な更新を行います。</p>
+<ul class="start">
+<li><a href="{{ '/learn/' | relative_url }}">AIセーフティの基礎</a></li>
+<li><a href="{{ '/report-2026/' | relative_url }}">AI Safety Annual Report 2026</a></li>
+</ul>
 </header>
+
+<section>
+<h2>AIの安全性に関する国内外の動向</h2>
+<ol class="news">
+{% for n in site.data.news limit:3 %}<li><p class="meta">{{ n.date | date: "%-m月%-d日" }}　{{ n.org }}（{{ n.place }}）</p><a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.read }}">{{ n.title }}</a></li>
+{% endfor %}</ol>
+<p class="more"><a href="{{ '/news/' | relative_url }}">動向の一覧</a></p>
+</section>
 
 <section class="balance">
 <h2>AIの応答における2つの失敗</h2>
@@ -16,14 +27,6 @@ home: true
 <li class="over"><b>無害な依頼を拒否する</b>例: 包丁の研ぎ方を回答しない</li>
 </ul>
 <p>有害な応答を防ぐことと、必要な質問に回答すること。AIの安全性評価では、その両方を確認します。</p>
-</section>
-
-<section>
-<h2>AIの安全性に関する国内外の動向</h2>
-<ol class="news">
-{% for n in site.data.news limit:3 %}<li><p class="meta">{{ n.date | date: "%-m月%-d日" }}　{{ n.org }}（{{ n.place }}）</p><a href="{{ '/news/' | relative_url }}#{{ n.date | date: '%Y-%m-%d' }}-{{ n.read }}">{{ n.title }}</a></li>
-{% endfor %}</ol>
-<p class="more"><a href="{{ '/news/' | relative_url }}">動向の一覧</a></p>
 </section>
 
 <section id="contents">
