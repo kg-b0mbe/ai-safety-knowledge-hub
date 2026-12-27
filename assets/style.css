@@ -27,7 +27,10 @@ b,strong,th{font-weight:600}
 
 /* トップ */
 .hero{padding-block:clamp(3rem,11vh,6.5rem) clamp(3.5rem,10vh,6rem)}
-.hero h1{font-size:clamp(1.875rem,1.3rem + 2.6vw,2.75rem);margin:0 0 1.5rem}
+.hero h1{font-size:clamp(1.625rem,1.3rem + 1.5vw,2.125rem);margin:0 0 1.5rem}
+.hero h1 span{display:inline-block}
+.start{list-style:none;margin:0;padding:0}
+.start li{padding-block:.25rem}
 .hero p{margin:0 0 1.5rem;word-break:auto-phrase;text-wrap:pretty}
 .home section{margin-bottom:clamp(4rem,10vh,6rem)}
 .home h2{font-size:1.25rem;margin:0 0 1.75rem}
@@ -117,6 +120,11 @@ b,strong,th{font-weight:600}
 .doc .item h2{margin:.25rem 0 1rem}
 .doc .item .meta{margin:0}
 .item .meta span{margin-inline-start:1rem}
+.item .meta span a{color:inherit}
+.orgs{margin-top:6rem}
+.orgs dl{margin:0}
+.orgs dt{font-weight:600;border-top:1px solid var(--rule);padding-top:1.25rem;scroll-margin-top:1.5rem}
+.orgs dd{margin:.25rem 0 1.5rem;font-size:.9375rem;line-height:1.85}
 
 .site-foot{padding-block:7rem 3rem;font-size:.8125rem;color:var(--quiet)}
 .site-foot p{margin:0}

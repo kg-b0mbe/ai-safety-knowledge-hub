@@ -2,13 +2,21 @@
 title: AIの安全性に関する国内外の動向
 ---
 <h1>AIの安全性に関する国内外の動向</h1>
-<p>UK AISI をはじめとする公的機関、研究機関、企業の発表のうち、AIの安全性の理解に資するものを選定し、原典に基づいて要約する。</p>
-{% for n in site.data.news %}{% assign c = site.course | where: "path", n.read | first %}
+<p>UK AISI をはじめとする公的機関、研究機関、企業の発表のうち、AIの安全性の理解に資するものを選定し、原典に基づいて要約する。各機関の概要は、<a href="#orgs">本ページの末尾</a>に示す。</p>
+{% for n in site.data.news %}{% assign c = site.course | where: "path", n.read | first %}{% assign o = site.data.orgs | where: "name", n.org | first %}
 <article class="item" id="{{ n.date | date: '%Y-%m-%d' }}-{{ n.read }}">
-<p class="meta"><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%Y年%-m月%-d日" }}</time><span>{{ n.org }}（{{ n.place }}）</span></p>
+<p class="meta"><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%Y年%-m月%-d日" }}</time><span>{% if o %}<a href="#{{ o.id }}">{{ n.org }}</a>{% else %}{{ n.org }}{% endif %}（{{ n.place }}）</span></p>
 <h2>{{ n.title }}</h2>
 <p>{{ n.body }}</p>
 <p><strong>意義</strong>: {{ n.why }}</p>
 <p class="links"><a href="{{ n.url }}">{{ n.org }}の発表{% if n.place != "日本" %}（英語）{% endif %}</a><br>関連する章: <a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a></p>
 </article>
 {% endfor %}
+
+<section class="orgs">
+<h2 id="orgs">主な機関の概要</h2>
+<dl>
+{% for o in site.data.orgs %}{% assign c = site.course | where: "path", o.read | first %}<dt id="{{ o.id }}">{{ o.name }}（{{ o.place }}）</dt>
+<dd>{{ o.body }}<br><a href="{{ o.url }}">公式サイト{% if o.place != "日本" %}（英語）{% endif %}</a>{% if c %}<br>関連する章: <a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a>{% endif %}</dd>
+{% endfor %}</dl>
+</section>
