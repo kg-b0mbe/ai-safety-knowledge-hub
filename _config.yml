@@ -90,6 +90,12 @@ defaults:
       path: ""
     values:
       layout: default
+      # リンクを共有したときに表示される画像（全ページ共通）
+      image:
+        path: /assets/og.png
+        width: 1200
+        height: 630
+        alt: "AIセーフティ ナレッジハブ。AIの安全性に関する評価手法、制度、国内外の動向"
 
 exclude:
   - LICENSE
