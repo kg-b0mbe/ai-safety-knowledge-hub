@@ -17,6 +17,6 @@ title: AIの安全性に関する国内外の動向
 <h2 id="orgs">主な機関の概要</h2>
 <dl>
 {% for o in site.data.orgs %}{% assign c = site.course | where: "path", o.read | first %}<dt id="{{ o.id }}">{{ o.name }}（{{ o.place }}）</dt>
-<dd>{{ o.body }}<br><a href="{{ o.url }}">公式サイト{% if o.place != "日本" %}（英語）{% endif %}</a>{% if c %}<br>関連する章: <a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a>{% endif %}</dd>
+<dd>{{ o.body }}<br><a href="{{ o.url }}">公式サイト{% if o.place != "日本" %}（英語）{% endif %}</a>{% if o.read and c %}<br>関連する章: <a href="{{ c.path | prepend: '/' | append: '/' | relative_url }}">{{ c.title }}</a>{% endif %}</dd>
 {% endfor %}</dl>
 </section>
