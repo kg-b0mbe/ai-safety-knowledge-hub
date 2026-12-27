@@ -308,3 +308,121 @@
   url: https://arxiv.org/abs/2602.04896
   body: 学習し直さずにAIの答え方を変えるアクティベーション・ステアリングについて、無害な目的の調整でも安全対策が弱まり、ジェイルブレイク攻撃が通りやすくなることを示した。
   read: uncensored
+- title: "Some Moral and Technical Consequences of Automation"
+  by: "Norbert Wiener。Science 131巻"
+  date: "1960-05"
+  topics: ["安全性の全体像", "アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://doi.org/10.1126/science.131.3410.1355
+  body: "学習する機械が、設計者の予想しない方法で目的を追求する危険を指摘し、機械に与える目的を確かめる必要を論じた。"
+  read: history
+- title: "Concrete Problems in AI Safety"
+  by: "Dario Amodei、Chris Olah、Jacob Steinhardt、Paul Christiano、John Schulman、Dan Mané（arXiv:1606.06565）"
+  date: "2016-06"
+  topics: ["安全性の全体像", "アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/1606.06565
+  body: "意図しない有害な動作を「事故」と捉え、研究すべき5つの課題に整理した。"
+  read: history
+- title: "Deep reinforcement learning from human preferences"
+  by: "Paul Christiano ほか（arXiv:1706.03741）"
+  date: "2017-06"
+  topics: ["アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/1706.03741
+  body: "人の好みの比較からAIに目的を学習させる手法を示した。人のフィードバックによる強化学習（RLHF）の基礎である。"
+  read: history
+- title: "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification"
+  by: "Joy Buolamwini、Timnit Gebru。FAT* 2018"
+  date: "2018-02"
+  topics: ["偏りと公平性"]
+  lang: 英語
+  kind: 論文
+  url: https://proceedings.mlr.press/v81/buolamwini18a.html
+  body: "市販の顔分析3製品の性別判定を調べ、肌の色と性別によって誤判定率に大きな差があることを示した。"
+  read: history
+- title: "TruthfulQA: Measuring How Models Mimic Human Falsehoods"
+  by: "Stephanie Lin、Jacob Hilton、Owain Evans（arXiv:2109.07958）。ACL 2022"
+  date: "2021-09"
+  topics: ["評価データとベンチマーク"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2109.07958
+  body: "人が誤解しやすい817問で、応答の正確さを測るベンチマーク。"
+  read: history
+- title: "Red Teaming Language Models with Language Models"
+  by: "Ethan Perez ほか（arXiv:2202.03286）"
+  date: "2022-02"
+  topics: ["攻撃とレッドチーミング"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2202.03286
+  body: "AIを用いて別のAIの有害な応答を探す、自動レッドチーミングの手法を示した。"
+  read: history
+- title: "Training language models to follow instructions with human feedback（InstructGPT）"
+  by: "Long Ouyang ほか（arXiv:2203.02155）"
+  date: "2022-03"
+  topics: ["アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2203.02155
+  body: "人のフィードバックによる強化学習を大規模言語モデルに適用し、指示への適合と有害な出力の減少を示した。"
+  read: history
+- title: "Constitutional AI: Harmlessness from AI Feedback"
+  by: "Yuntao Bai ほか（arXiv:2212.08073）"
+  date: "2022-12"
+  topics: ["アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2212.08073
+  body: "文章で定めた原則に基づき、AI自身の評価を用いて有害な応答を減らす手法を示した。"
+  read: history
+- title: "Universal and Transferable Adversarial Attacks on Aligned Language Models"
+  by: "Andy Zou ほか（arXiv:2307.15043）"
+  date: "2023-07"
+  topics: ["攻撃とレッドチーミング"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2307.15043
+  body: "安全対策を回避する入力を自動で生成し、それが複数の製品に共通して有効であることを示した。"
+  read: history
+- title: "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training"
+  by: "Evan Hubinger ほか（arXiv:2401.05566）"
+  date: "2024-01"
+  topics: ["アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2401.05566
+  body: "特定の条件でだけ有害となるモデルを実験用に作り、標準的な安全性の学習では除去できない場合があることを示した。"
+  read: history
+- title: "Alignment faking in large language models"
+  by: "Ryan Greenblatt ほか（arXiv:2412.14093）"
+  date: "2024-12"
+  topics: ["アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2412.14093
+  body: "学習中と判断したモデルが、自らの方針を変えられないように、表面上だけ従う例を実験で示した。"
+  read: history
+- title: "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs"
+  by: "Jan Betley ほか（arXiv:2502.17424）。Nature に拡張版"
+  date: "2025-02"
+  topics: ["アラインメント", "安全対策の除去"]
+  lang: 英語
+  kind: 論文
+  url: https://arxiv.org/abs/2502.17424
+  body: "安全でないコードを書く学習だけで、無関係な質問にも有害な応答をするようになる現象を示した。"
+  read: history
+- title: "The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents"
+  by: "Nick Bostrom。Minds and Machines"
+  date: "2012-05"
+  topics: ["安全性の全体像", "アラインメント"]
+  lang: 英語
+  kind: 論文
+  url: https://nickbostrom.com/superintelligentwill.pdf
+  body: "知能の高さと目的の内容は別の問題であり、目的が異なっても、高度なAIは共通の中間目標を追求しやすいと論じた哲学の論文。"
+  read: history
+  when: 2012年

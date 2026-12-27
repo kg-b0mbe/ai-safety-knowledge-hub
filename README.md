@@ -32,7 +32,8 @@
 12. [日本におけるAIの安全性研究](japan-research/README.md): 大学、公的機関、企業によるAIの安全性に関する研究を、論文と公開資料に基づいて主題ごとに示す。
 13. [AIの安全性に関する研究と議論への参加方法](join/README.md): LLM-jp への参加方法と、2027年4月に新設される情報処理学会 AI Safety研究会について示す。
 14. [AIの安全性に関するガイドラインと制度](guidelines/README.md): 日本、英国、米国の公的機関などが公開しているガイドラインと枠組みを示す。
-15. [AIの安全性に関する論文と資料](https://kg-b0mbe.github.io/ai-safety-knowledge-hub/references/): 本サイトの記述の根拠とした論文と資料の一覧。テーマ、言語、種類による絞り込みができる。
+15. [AIの安全性に関する研究とインシデントの歴史](history/README.md): AIの安全性の議論に影響を与えたインシデント、論文、研究者、制度の節目を示す。
+16. [AIの安全性に関する論文と資料](https://kg-b0mbe.github.io/ai-safety-knowledge-hub/references/): 本サイトの記述の根拠とした論文と資料の一覧。テーマ、言語、種類による絞り込みができる。
 
 ## ライセンス
 
