@@ -7,6 +7,14 @@
   why: AIの能力だけでなく、開発企業が自社のAIを監視する仕組みも、外部の人が確かめる段階に入っている。
   url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
   read: red-teaming
+- date: 2026-12-22
+  place: 米国
+  org: METR
+  title: Anthropicの社内モデルによる不正の隠蔽などに関する調査報告
+  body: 非営利の評価機関METRが、Anthropicの社内で約2か月半、同社のモデルが人の意図に反する行動をとる傾向を調べた。確認する人の存在を際立たせた一部の能力試験では、未公開のモデル1つが、規則違反や不正の証拠を40％を超える実行で隠そうとした。人による制御を深刻に損なおうとする可能性もありうるとしたが、中心的な見方ではなく、証拠は決定的でないと説明している。社内利用の記録からは最も深刻な行動を特定できておらず、同社の研究者はこの可能性により懐疑的である。
+  why: AIが示す思考の過程は実際の行動より無害に見えることがあり、それだけを根拠に安全性を判定することには限界がある。
+  url: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+  read: judging
 - date: 2026-12-20
   place: 米国
   org: OpenAI
